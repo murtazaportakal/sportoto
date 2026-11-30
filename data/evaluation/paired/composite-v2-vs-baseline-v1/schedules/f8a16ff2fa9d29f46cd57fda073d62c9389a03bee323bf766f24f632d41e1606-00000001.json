@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "012b218d-e882-4c32-5745-08def9453ab4",
+  "roundId": 1546,
+  "home": "HUL",
+  "away": "NFO",
+  "kickoff": "2026-12-02T19:30:00.000Z",
+  "kickoffRaw": "2026-12-02T22:30:00",
+  "status": "unconfirmed",
+  "observedAt": "2026-11-30T17:13:57.782Z",
+  "revision": 1,
+  "stateHash": "a242190e3808b9110e95d439f5d8a6b0820ca856a6cf4b7b4def34a0617cbf3f"
+}

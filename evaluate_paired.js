@@ -39,7 +39,8 @@ function evaluatePaired(directory) {
     registeredAt:registered.registeredAt,totalForecasts:forecasts.length,evaluated:rows.length,excluded,
     candidateVersion:config.candidate.version,incumbentVersion:config.incumbent.version,rollbackVersion:config.incumbent.version,baselineVersion:config.baseline.version,
     identicalFixtureSet:true,candidate:roleMetrics(rows,'candidate'),incumbent:roleMetrics(rows,'incumbent'),baseline:roleMetrics(rows,'baseline'),uniform:roleMetrics(rows,'uniform'),
-    byLeague,bySeason:subsets(rows,'season'),byEstimatedInputs:subsets(rows,'estimatedInputs'),pairedIntervals:{incumbent:pairedInterval(rows,'incumbent'),baseline:pairedInterval(rows,'baseline')},
+    byLeague,bySeason:subsets(rows,'season'),byEstimatedInputs:subsets(rows,'estimatedInputs'),pairedIntervals:{incumbent:pairedInterval(rows,'incumbent'),baseline:pairedInterval(rows,'baseline'),
+      incumbentAgainstBaseline:pairedInterval(rows.map(row=>({...row,probabilities:row.incumbent})),'baseline')},
     independentTestReview:reviewApplies?review.independentTestReview:'pending',leagueAndClassReview:reviewApplies?review.leagueAndClassReview:'pending',
     reviewStatus:{provided:Boolean(review),appliesToEvidence:reviewApplies},
     sampleProgress:{requiredSettled:evidenceRequirements.settled,settled:rows.length,remainingSettled:Math.max(0,evidenceRequirements.settled-rows.length),requiredPerLeague:evidenceRequirements.perLeague}};

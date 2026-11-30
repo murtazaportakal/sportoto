@@ -14,6 +14,6 @@ function settleForecast(forecast,schedules,results) {
   if(Date.parse(observation.kickoff)!==kickoff||!Number.isFinite(observedAt)||observedAt<=kickoff)return {reason:'result-cutoff-mismatch'};
   const result=observation.result;
   if(![result?.homeGoals,result?.awayGoals].every(v=>Number.isInteger(v)&&v>=0)||result.outcome!==(result.homeGoals>result.awayGoals?'1':result.homeGoals<result.awayGoals?'2':'X'))return {reason:'invalid-result'};
-  return {result,observation};
+  return {result,observation,confirmedAt:latestSchedule.observedAt};
 }
 module.exports={settleForecast};

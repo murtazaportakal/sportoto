@@ -4,8 +4,8 @@
   "modelFamily": "live-composite-v1",
   "experimentId": "composite-challenger-v2",
   "protocolHash": "3741b5d8ffb254c43f2ce5c22e5ed3f708606b1beb796152ed6e9eb660bdd0ec",
-  "dataHash": "d7430fa418e068ecdad096d10eca05e00aa38ea18472e9efe68a7a527512188a",
-  "evaluationCodeHash": "6c1badf3d0ae88153f74b0d604fb9af1a3c9e57b4b3f528a437c880acce22bb2",
+  "dataHash": "eb48b197966eb0b3039608681cc2481c86d135a21431aa4b4e6fe394d5e71460",
+  "evaluationCodeHash": "1a7cb429dad1dd337333a2d143a8d8cf4c9c868820146142866a2914f4c8c656",
   "registeredAt": "2026-11-26T20:37:56.446Z",
   "totalForecasts": 25,
   "evaluated": 13,
@@ -6603,6 +6603,17 @@
       "mean": null
     },
     "baseline": {
+      "method": "paired matchweek cluster bootstrap",
+      "seed": 20261107,
+      "iterations": 1000,
+      "groups": 1,
+      "reference": "baseline",
+      "confidence": 0.95,
+      "lower": null,
+      "upper": null,
+      "mean": null
+    },
+    "incumbentAgainstBaseline": {
       "method": "paired matchweek cluster bootstrap",
       "seed": 20261107,
       "iterations": 1000,

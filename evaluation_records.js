@@ -1,7 +1,6 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const {FeatureEngineering} = require('./ml/feature_engineering');
 const {PredictionEngine} = require('./ml/prediction_engine');
 const {LiveData} = require('./live_data');
 const {PredictionPipeline} = require('./ml/prediction_pipeline');
@@ -39,7 +38,10 @@ function recordEvaluation(data, directory=path.join(__dirname,'data','evaluation
   const counts={captured:0,existing:0,ineligible:{},resultObservations:0};
   const inputs={schemaVersion:1,teams:data.teams,fixtures:data.fixtures,model:data.model,updatedAt:data.updatedAt};
   const inputHash=digest(inputs);
-  const sourceCode=Object.fromEntries(['ml/feature_engineering.js','ml/prediction_engine.js','ml/prediction_pipeline.js'].map(p=>[p,fs.readFileSync(path.join(__dirname,p),'utf8')]));
+  const featureSource=data.model.version==='baseline-v1'||data.model.featureSource==='ml/baseline_v1_feature_engineering.js'
+    ? 'ml/baseline_v1_feature_engineering.js':'ml/feature_engineering.js';
+  const {FeatureEngineering}=require('./'+featureSource);
+  const sourceCode=Object.fromEntries(['ml/feature_engineering.js','ml/prediction_engine.js','ml/prediction_pipeline.js'].map(p=>[p,fs.readFileSync(path.join(__dirname,p==='ml/feature_engineering.js'?featureSource:p),'utf8')]));
   const codeHash=digest(sourceCode);
   const vectors=FeatureEngineering.buildAllFeatureVectors(data.teams,[]);
   for(const f of data.fixtures) {

@@ -5,7 +5,7 @@ function readRecords(directory,kind) {
  const folder=path.join(directory,kind);
  return fs.existsSync(folder)?fs.readdirSync(folder).filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync(path.join(folder,f),'utf8'))):[];
 }
-function evaluateRecords(directory=path.join(__dirname,'data','evaluation')) {
+function evaluateRecords(directory=path.join(__dirname,'data','evaluation'), onSettled = () => {}) {
  const forecasts=readRecords(directory,'forecasts'),results=readRecords(directory,'results'),schedules=readRecords(directory,'schedules');
  const report={schemaVersion:1,evaluationType:'recorded-pre-match-forecasts',validationStatus:'insufficient-evidence',totalForecasts:forecasts.length,evaluated:0,excluded:{},accuracy:null,brierScore:null,logLoss:null,uniformLogLoss:Math.log(3)};
  let correct=0,brier=0,loss=0;
@@ -28,6 +28,9 @@ function evaluateRecords(directory=path.join(__dirname,'data','evaluation')) {
   const settlement=require('./settlement').settleForecast(forecast,schedules,results);
   if(settlement.reason){exclude(settlement.reason);continue;}
   const r=settlement.result;
+  onSettled({forecast,inputs:artifacts.inputs,result:r,
+   observedAt:new Date(Math.max(Date.parse(settlement.confirmedAt),Date.parse(settlement.observation.observedAt))).toISOString(),
+   resultHash:digest({observation:settlement.observation,confirmedAt:settlement.confirmedAt})});
   const p=[forecast.probabilities.win,forecast.probabilities.draw,forecast.probabilities.loss],index=['1','X','2'].indexOf(r.outcome);
   correct+=PredictionEngine.pickOutcome(forecast.probabilities)===r.outcome?1:0;
   brier+=p.reduce((sum,value,i)=>sum+(value-(i===index?1:0))**2,0);

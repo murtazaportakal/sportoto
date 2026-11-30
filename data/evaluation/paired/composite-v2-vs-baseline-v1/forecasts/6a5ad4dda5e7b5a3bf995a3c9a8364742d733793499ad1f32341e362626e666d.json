@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "evaluationType": "prospective-paired-live-models",
+  "experimentId": "composite-v2-vs-baseline-v1",
+  "provider": "sportoto",
+  "providerId": "114f4c94-1f4a-48f3-574a-08def9453ab4",
+  "roundId": 1546,
+  "fixture": {
+    "id": 9,
+    "providerId": "114f4c94-1f4a-48f3-574a-08def9453ab4",
+    "roundId": 1546,
+    "leagueId": 36,
+    "home": "BOU",
+    "away": "BHA",
+    "homeName": "AFC Bournemouth",
+    "awayName": "Brighton & Hove Albion",
+    "kickoffRaw": "2026-12-02T23:15:00",
+    "kickoff": "2026-12-02T20:15:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "eng.1",
+      "matchId": "401879223",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
+      "fetchedAt": "2026-11-30T17:13:57.710Z",
+      "rawKickoff": "2026-12-02T20:15Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-11-30T17:13:57.782Z",
+  "protocolHash": "5b600df407e4980fbe26a4568b942781fdca76586ed7c41c028ee60d04b375c1",
+  "codeHash": "39f0d4d16aef3bdfcf59044e63999ab7fc765a2f4740efa22dfb4bb3b7089999",
+  "inputHash": "a582a0f87ce041c98949a5e0ac3e9ee3d1cea8fe902a8deaffdbe8cc28507963",
+  "predictions": {
+    "incumbent": {
+      "win": 0.36031577007372795,
+      "draw": 0.22639999261178426,
+      "loss": 0.4132842373144878,
+      "differential": -0.06071036842105258
+    },
+    "candidate": {
+      "win": 0.39714291431649856,
+      "draw": 0.23566147575370253,
+      "loss": 0.3671956099297989,
+      "differential": -0.049255215053763415
+    },
+    "baseline": {
+      "win": 0.36254638927369554,
+      "draw": 0.26,
+      "loss": 0.37745361072630446
+    },
+    "uniform": {
+      "win": 0.3333333333333333,
+      "draw": 0.3333333333333333,
+      "loss": 0.3333333333333333
+    }
+  },
+  "policy": "first-eligible-paired-observation-after-protocol-registration"
+}

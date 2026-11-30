@@ -11,12 +11,13 @@ Scope: a 15-match Sportoto ticket, 1/X/2 probabilities, system coupons, and hist
 - `npm run history` — explicitly refresh both historical datasets together; this is separate from the daily sync.
 - `npm run tune` — print a tuning report without saving it. The sync saves research candidates to data/tuning_report.json; it does not change data/active_model.json.
 - `npm run schedule` — optional Windows Task Scheduler registration; requires administrator access.
-- `npm run test:browser` — run rendered Chrome smoke checks after `npm run build`; set CHROME_PATH if needed.
+- `npm run test:browser` — run rendered Chrome smoke checks against the local server; set CHROME_PATH if needed.
 - `npm run research` / `npm run research:final` — freeze a results-only chronological experiment and record its final evaluation once.
 - `node walk_forward_evaluation.js` — evaluate expanding-window development folds without touching the final test.
 - `node release_gate.js <evidence.json>` — check prospective release requirements; never changes the active model.
 - `npm run evidence` — show the original incumbent stream and paired experiments, exclusions, pauses and progress toward the 500-match/100-per-league requirements. Thresholds alone do not authorize promotion; comparison results and review are also required.
 - `npm run evaluate:paired` — replay and score the frozen prospective comparison; produces evidence in the format consumed by release_gate.js.
+- `npm run evaluate:paired -- data/evaluation/paired/composite-v2-vs-baseline-v1` — report accuracy and log loss for the active model and the original baseline-v1 on the same prospectively recorded fixtures. Each sync captures eligible pre-kickoff forecasts and polls confirmed results.
 
 After pulling the repository, run `npm ci` to install dependencies, `npm run sync` to refresh the data, and `npm start` to open the local app. Opening index.html directly can prevent data updates from loading. The local server exposes only browser assets, serves the saved preview with the published model, and reads current source files on refresh.
 
@@ -27,7 +28,7 @@ The match guide supports English/Turkish, team search, mobile match cards and a 
 | Source | Consumer | Purpose / outputs |
 | --- | --- | --- |
 | `webapi.sportoto.gov.tr/api/GameRound` | auto_sync.js | Find the latest published round |
-| `webapi.sportoto.gov.tr/api/GameMatch/GetGameMatches/` | auto_sync.js | Write 15 fixtures, matches.txt and the round heading |
+| `webapi.sportoto.gov.tr/api/GameMatch/GetGameMatches/` | auto_sync.js | Write 15 fixtures and the round heading |
 | `site.web.api.espn.com/apis/v2/sports/soccer/{league}/standings` | auto_stats_update.js | Refresh team statistics for supported leagues in data/sportoto_data.js |
 | `site.web.api.espn.com/apis/v2/sports/soccer/uefa.nations/standings` | auto_stats_update.js | Current Nations League national-team statistics with labelled generic priors |
 | `match.uefa.com/v5/matches?competitionId=2014&seasonYear={year}` | verified_kickoffs.js | Independently match national fixtures and preserve explicit UTC kickoff evidence |
@@ -59,9 +60,13 @@ See [the implementation status](docs/RELIABILITY_PLAN.md) and [operations runboo
 
 ## Local data updates
 
-`npm run build` recreates _site with only browser assets. The refresh contract is in live_data.js. Sync stages all working outputs, records rollback originals, replaces live.json last and recovers interrupted commits. Existing data remains available after source failure. Its timestamp means last successful refresh, not that every team has current source coverage. See the runbook for filesystem transaction limits and recovery.
+Each `npm run sync` can switch the active model between `composite-v2` and `baseline-v1`. The head-to-head must have at least 500 confirmed matches and 100 per included league. The winner must improve log loss over both alternatives, with paired confidence intervals favoring the winner and no regression in pick accuracy, class recall, league log loss, Brier score, or calibration under the selection policy. The sync saves both the previous configuration and the evidence hash under `data/evaluation/model_switches/`. Other experiments follow the reviewed release process.
 
-matches.txt is generated output, not a required manual input. The Windows scheduler can optionally refresh the local data once a day. Automation refreshes fixtures/statistics and polls final results for recorded forecasts; it is not a real-time score feed.
+Sync also trains challengers automatically. It tunes home advantage and draw probability on at least 100 settled pre-kickoff records from eight older rounds and validates on at least 30 records from three later rounds. A challenger with lower validation log loss and at least the same pick accuracy enters a frozen prospective trial. Only that trial can earn an automatic switch under the same evidence rules. Sync runs one trained trial at a time, ends an inconclusive trial after 750 settled matches, and waits for three new eligible rounds before retrying training for the same active model. The current phase and sample counts are in `data/evaluation/training.json`.
+
+The refresh contract is in live_data.js. Sync stages all working outputs, records rollback originals, replaces live.json last and recovers interrupted commits. Existing data remains available after source failure. Its timestamp means last successful refresh, not that every team has current source coverage. See the runbook for filesystem transaction limits and recovery.
+
+The Windows scheduler can optionally refresh the local data once a day. Automation refreshes fixtures/statistics and polls final results for recorded forecasts; it is not a real-time score feed.
 
 ## Evaluation records
 

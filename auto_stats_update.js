@@ -2,7 +2,6 @@ const axios = require('axios');
 const fs = require('fs');
 const path = require('path');
 const { getCode } = require('./team_mapping');
-const dataFile = path.join(__dirname, 'data', 'sportoto_data.js');
 const leagues = ['tur.1', 'eng.1', 'esp.1', 'ger.1', 'ita.1', 'fra.1'];
 const secondTierLeagues = ['eng.2', 'ger.2', 'ita.2'];
 const uefaClubLeagues = ['uefa.champions', 'uefa.europa', 'uefa.europa.conf'];

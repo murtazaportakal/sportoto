@@ -1,0 +1,18 @@
+{
+  "requirements": {
+    "trainMatches": 100,
+    "validationMatches": 30,
+    "trainRounds": 8,
+    "validationRounds": 3,
+    "newRounds": 3
+  },
+  "eligibleMatches": 42,
+  "eligibleRounds": 3,
+  "trainMatches": 0,
+  "validationMatches": 42,
+  "trainRounds": 0,
+  "validationRounds": 3,
+  "phase": "waiting-for-data",
+  "checkedAt": "2026-11-30T17:32:51.929Z",
+  "activeModel": "composite-v2"
+}

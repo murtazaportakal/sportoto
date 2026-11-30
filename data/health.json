@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T15:41:15.399Z",
+  "checkedAt": "2026-11-30T17:32:47.044Z",
   "status": "ok",
   "warnings": [],
   "modelVersion": "composite-v2",
@@ -12,78 +12,78 @@
     {
       "source": "espn:eng.2",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:ger.2",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:ita.2",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:tur.1",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:eng.1",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:esp.1",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:ger.1",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:ita.1",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:fra.1",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:uefa.champions",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:uefa.europa",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "espn:uefa.europa.conf",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:14.766Z"
+      "fetchedAt": "2026-11-30T17:32:46.687Z"
     },
     {
       "source": "sportoto",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:15.291Z"
+      "fetchedAt": "2026-11-30T17:32:46.993Z"
     },
     {
       "source": "espn:eng.1:kickoffs",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:15.292Z",
+      "fetchedAt": "2026-11-30T17:32:46.993Z",
       "matched": 8
     },
     {
       "source": "espn:esp.1:kickoffs",
       "status": "ok",
-      "fetchedAt": "2026-11-30T15:41:15.292Z",
+      "fetchedAt": "2026-11-30T17:32:46.993Z",
       "matched": 2
     },
     {
@@ -111,6 +111,18 @@
       "settled": 13,
       "paused": null,
       "releaseEligible": false
+    },
+    {
+      "experimentId": "composite-v2-vs-baseline-v1",
+      "captured": 10,
+      "settled": 0,
+      "paused": null,
+      "releaseEligible": false
     }
-  ]
+  ],
+  "training": {
+    "phase": "waiting-for-data",
+    "experimentId": null,
+    "prospective": null
+  }
 }

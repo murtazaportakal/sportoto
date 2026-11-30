@@ -1,5 +1,6 @@
 const assert=require('node:assert/strict');
 const {releaseGate}=require('./release_gate');
+const {selectModel}=require('./model_selection');
 const {healthReport}=require('./health_report');
 const {LiveData}=require('./live_data');
 const data=require('./data/live.json');
@@ -17,6 +18,22 @@ for(const change of [{candidate:{...evidence.candidate,count:499}},{evaluationTy
   if(!Object.keys(change).length){assert.equal(releaseGate({}).eligible,false);continue;}
   assert.equal(releaseGate({...evidence,...change}).eligible,false);
 }
+const comparison=require('./data/baseline_comparison.json');
+const metric=(logLoss,accuracy)=>({count:500,logLoss,accuracy,brierScore:logLoss/2,calibrationError:logLoss/10,recall:{'1':accuracy,X:accuracy,'2':accuracy}});
+const stronger=metric(.9,.55),weaker=metric(1,.5);
+const makeComparison=(incumbent,candidate,interval)=>({
+  experimentId:comparison.experimentId,incumbentVersion:comparison.incumbent.version,candidateVersion:comparison.candidate.version,
+  evaluated:500,identicalFixtureSet:true,incumbent,candidate,baseline:metric(1.1,.45),
+  pairedIntervals:{incumbent:interval,baseline:{groups:40,upper:-.01},incumbentAgainstBaseline:{groups:40,upper:-.01}},
+  byLeague:{test:{count:500,incumbent,candidate}}
+});
+const baselineWin=makeComparison(weaker,stronger,{groups:40,lower:-.15,upper:-.02});
+const promoted=selectModel(comparison.incumbent,comparison,baselineWin);
+assert.equal(promoted.version,'baseline-v1');
+assert.equal(selectModel(promoted,comparison,baselineWin),null);
+assert.equal(selectModel(comparison.incumbent,comparison,{...baselineWin,evaluated:499}),null);
+assert.equal(selectModel(comparison.incumbent,comparison,makeComparison(weaker,stronger,{groups:40,lower:-.15,upper:.01})),null);
+assert.equal(selectModel(promoted,comparison,makeComparison(stronger,weaker,{groups:40,lower:.02,upper:.15})).version,'composite-v2');
 const health=healthReport(data,null,[],data.updatedAt);
 assert.equal(health.totalFixtures,15);assert.equal(health.supportedFixtures+health.missing.length,15);
 assert.ok(healthReport(data,null,[],new Date(Date.parse(data.updatedAt)+49*3600000).toISOString()).warnings.includes('stale-snapshot'));

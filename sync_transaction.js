@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const outputs = ['data/sportoto_data.js', 'data/tuning_report.json', 'matches.txt', 'index.html', 'data/evaluation', 'data/health.json', 'data/live.json'];
+const outputs = ['data/active_model.json', 'data/sportoto_data.js', 'data/tuning_report.json', 'index.html', 'data/evaluation', 'data/health.json', 'data/live.json'];
 function within(root, relative) {
   const target = path.resolve(root, relative);
   if (!target.startsWith(path.resolve(root) + path.sep)) throw new Error('Unsafe transaction path');
@@ -55,7 +55,7 @@ async function syncTransaction(root, task, {beforeReplace = () => {}} = {}) {
     if (fs.existsSync(transaction)) throw new Error('Unowned transaction directory; inspect before recovery');
     owned=true;
     const stage = path.join(transaction, 'stage');
-    for (const file of files(root, [...outputs, 'data/active_model.json', 'data/prospective_experiment.json'])) copy(within(root,file),within(stage,file));
+    for (const file of files(root, [...outputs, 'data/prospective_experiment.json', 'data/baseline_comparison.json'])) copy(within(root,file),within(stage,file));
     const result = await task(stage);
     const staged = files(stage, outputs).sort((a,b) => Number(a.replaceAll('\\','/') === 'data/live.json') - Number(b.replaceAll('\\','/') === 'data/live.json') || a.localeCompare(b));
     manifest = staged.map(file => ({file,existed:fs.existsSync(within(root,file))}));

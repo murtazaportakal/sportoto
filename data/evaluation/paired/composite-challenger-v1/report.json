@@ -4,8 +4,8 @@
   "modelFamily": "live-composite-v1",
   "experimentId": "composite-challenger-v1",
   "protocolHash": "f6a9d062cf8c333a746f3b2af21fbcc3b0740300674971cb4ebb7d1ee510f380",
-  "dataHash": "969c704174a070a1075eaff57f870b3311e0db02eda89ee299994b231097b9fd",
-  "evaluationCodeHash": "6c1badf3d0ae88153f74b0d604fb9af1a3c9e57b4b3f528a437c880acce22bb2",
+  "dataHash": "ec57d0e32cc34f4c28b58c2c086cd657f595cb94456e82ffd46edfd9438fc682",
+  "evaluationCodeHash": "1a7cb429dad1dd337333a2d143a8d8cf4c9c868820146142866a2914f4c8c656",
   "registeredAt": "2026-11-07T19:40:38.847Z",
   "totalForecasts": 44,
   "evaluated": 42,
@@ -7623,6 +7623,17 @@
       "lower": -0.02695588980981486,
       "upper": 0.03554012778553255,
       "mean": 0.010767649250832824
+    },
+    "incumbentAgainstBaseline": {
+      "method": "paired matchweek cluster bootstrap",
+      "seed": 20261107,
+      "iterations": 1000,
+      "groups": 3,
+      "reference": "baseline",
+      "confidence": 0.95,
+      "lower": -0.028406187151117018,
+      "upper": 0.031055057771036253,
+      "mean": 0.0001011126639191509
     }
   },
   "independentTestReview": "pending",

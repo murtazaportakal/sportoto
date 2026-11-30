@@ -6,9 +6,12 @@ const {PredictionEngine}=require('./ml/prediction_engine');
 const {PredictionPipeline}=require('./ml/prediction_pipeline');
 const {PairedPrediction}=require('./ml/paired_prediction');
 const sources=['ml/feature_engineering.js','ml/prediction_engine.js','ml/prediction_pipeline.js','ml/paired_prediction.js'];
+const baselineV1Source='ml/baseline_v1_feature_engineering.js';
 function validateProtocol(config) {
   if(config?.schemaVersion!==1||!/^[-a-z0-9]+$/.test(config.experimentId)||config.modelFamily!=='live-composite-v1')throw new Error('Invalid prospective protocol');
   if(!config.incumbent?.version||!config.candidate?.version||config.incumbent.version===config.candidate.version||!config.baseline?.version||config.uniform?.version!=='uniform-v1')throw new Error('Missing distinct model versions');
+  if(config.candidate.featureSource!==undefined&&(config.candidate.version!=='baseline-v1'||config.candidate.featureSource!==baselineV1Source))throw new Error('Invalid archived feature source');
+  if(config.incumbent.featureSource!==undefined&&config.incumbent.featureSource!==baselineV1Source)throw new Error('Invalid incumbent feature source');
   for(const model of [config.incumbent,config.candidate]) {
     const p=model.params;
     if(!p||!Number.isFinite(p.sigmoidScale)||p.sigmoidScale<=0||!Number.isFinite(p.drawBase)||p.drawBase<=0||p.drawBase>=1||!Number.isFinite(p.homeAdvantageBoost)||p.homeAdvantageBoost<0||p.homeAdvantageBoost>.2)throw new Error('Invalid prospective parameters');
@@ -16,10 +19,24 @@ function validateProtocol(config) {
   const b=config.baseline;
   if(!Number.isFinite(b.ratingScale)||b.ratingScale<=0||!Number.isFinite(b.homeAdvantage)||!Number.isFinite(b.drawProbability)||b.drawProbability<=0||b.drawProbability>=1)throw new Error('Invalid baseline parameters');
 }
+function predictPaired(input,code,features,engine,pipeline,paired) {
+  const {fixture,teams,asOf,protocol}=input;
+  const source=protocol.incumbent.featureSource||protocol.candidate.featureSource;
+  if(!source)return paired.predict(input,features,engine,pipeline);
+  if(typeof code[source]!=='string')throw new Error('Missing archived feature source');
+  const archivedFeatures=vm.runInNewContext(code[source]+'\nFeatureEngineering',{}, {timeout:1000});
+  if(protocol.incumbent.featureSource)return paired.predict(input,archivedFeatures,engine,pipeline);
+  const predictions=paired.predict(input,features,engine,pipeline);
+  const vectors=archivedFeatures.buildAllFeatureVectors(teams,[]);
+  const candidate=pipeline.predict({fixture,vectors,params:protocol.candidate.params,asOf},archivedFeatures,engine);
+  return {...predictions,candidate:candidate.probabilities};
+}
 function recordPaired(data,config,directory,capturedAt=new Date().toISOString()) {
   LiveData.validate(data);validateProtocol(config);
   if(!Number.isFinite(Date.parse(capturedAt)))throw new Error('Invalid paired capture time');
-  const code=Object.fromEntries(sources.map(name=>[name,fs.readFileSync(path.join(__dirname,name),'utf8')])),codeHash=digest(code);
+  const archivedSource=config.incumbent.featureSource||config.candidate.featureSource;
+  const sourceFiles=archivedSource?[...sources,archivedSource]:sources;
+  const code=Object.fromEntries(sourceFiles.map(name=>[name,fs.readFileSync(path.join(__dirname,name),'utf8')])),codeHash=digest(code);
   const registration={schemaVersion:1,config,codeHash,registeredAt:capturedAt};
   writeOnce(path.join(directory,'protocol.json'),registration);
   writeOnce(path.join(directory,'code',codeHash+'.json'),code);
@@ -28,8 +45,11 @@ function recordPaired(data,config,directory,capturedAt=new Date().toISOString())
   if(!Number.isFinite(Date.parse(registered.registeredAt))||Date.parse(capturedAt)<Date.parse(registered.registeredAt))throw new Error('Capture precedes protocol registration');
   const counts={captured:0,existing:0,ineligible:{},resultObservations:0,paused:null};
   if(registered.codeHash!==codeHash)counts.paused='prediction-code-changed-new-experiment-required';
-  if(data.model.version!==config.incumbent.version||digest(data.model.params)!==digest(config.incumbent.params))counts.paused='active-model-changed-new-experiment-required';
-  const inputs={schemaVersion:1,teams:data.teams,fixtures:data.fixtures,model:data.model,updatedAt:data.updatedAt},inputHash=digest(inputs);
+  const matches=model=>data.model.version===model.version&&digest(data.model.params)===digest(model.params);
+  const activeIsArchivedCandidate=Boolean(config.candidate.featureSource&&matches(config.candidate));
+  if(!matches(config.incumbent)&&!activeIsArchivedCandidate)counts.paused='active-model-changed-new-experiment-required';
+  const model=activeIsArchivedCandidate?{...data.model,...config.incumbent}:data.model;
+  const inputs={schemaVersion:1,teams:data.teams,fixtures:data.fixtures,model,updatedAt:data.updatedAt},inputHash=digest(inputs);
   for(const fixture of data.fixtures) {
     if(!fixture.providerId)continue;
     recordSchedule(fixture,directory,capturedAt);if(recordResult(fixture,directory,capturedAt))counts.resultObservations++;
@@ -38,7 +58,8 @@ function recordPaired(data,config,directory,capturedAt=new Date().toISOString())
     const reason=eligibility(fixture,data.teams,capturedAt,data.updatedAt);
     if(reason){counts.ineligible[reason]=(counts.ineligible[reason]||0)+1;continue;}
     if(counts.paused)continue;
-    const predictions=PairedPrediction.predict({fixture,teams:data.teams,asOf:capturedAt,protocol:config},FeatureEngineering,PredictionEngine,PredictionPipeline);
+    const input={fixture,teams:data.teams,asOf:capturedAt,protocol:config};
+    const predictions=predictPaired(input,code,FeatureEngineering,PredictionEngine,PredictionPipeline,PairedPrediction);
     for(const value of Object.values(predictions))PredictionEngine.pickOutcome(value);
     writeOnce(path.join(directory,'inputs',inputHash+'.json'),inputs);writeOnce(path.join(directory,'code',codeHash+'.json'),code);
     const forecast={schemaVersion:1,evaluationType:'prospective-paired-live-models',experimentId:config.experimentId,provider:'sportoto',providerId:fixture.providerId,roundId:fixture.roundId,
@@ -63,7 +84,10 @@ function replayPaired(forecast,registered,inputs,code) {
   if(eligibility(fixture,inputs.teams,forecast.capturedAt,inputs.updatedAt))throw new Error('Ineligible paired snapshot');
   const context=vm.createContext({inputs,fixture,asOf:forecast.capturedAt,protocol:registered.config});
   for(const name of sources){if(typeof code[name]!=='string')throw new Error('Missing paired source');vm.runInContext(code[name],context,{timeout:1000});}
-  const predictions=vm.runInContext('PairedPrediction.predict({fixture,teams:inputs.teams,asOf,protocol},FeatureEngineering,PredictionEngine,PredictionPipeline)',context,{timeout:1000});
+  const predictions=predictPaired(
+    {fixture,teams:inputs.teams,asOf:forecast.capturedAt,protocol:registered.config},code,
+    vm.runInContext('FeatureEngineering',context),vm.runInContext('PredictionEngine',context),
+    vm.runInContext('PredictionPipeline',context),vm.runInContext('PairedPrediction',context));
   for(const role of ['incumbent','candidate','baseline','uniform']) {
     PredictionEngine.pickOutcome(forecast.predictions[role]);
     if(['win','draw','loss'].some(k=>Math.abs(predictions[role][k]-forecast.predictions[role][k])>1e-12))throw new Error('Paired prediction replay mismatch');

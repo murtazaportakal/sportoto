@@ -33,7 +33,7 @@ try {
   const context=vm.createContext({document,console:{warn(){}},AbortSignal,setInterval(cb,ms){assert.equal(ms,300000);interval=cb;},setTimeout:cb=>cb(),fetch:async (url,options)=>{fetchCount++;assert.match(url,/data\/live.json\?t=/);assert.equal(options.cache,'no-store');if(fail)throw new Error('offline');return {ok:true,json:async()=>structuredClone(payload)};}});
   for(const match of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"]+)"/g)) {
     const source=fs.readFileSync(match[1],'utf8').replace('  App.init();','  globalThis.app = App;');
-    vm.runInContext(source,context);
+    vm.runInContext(require('./browser_model').browserScript(match[1],source),context);
   }
   const app=context.app;
   await app.fetchLiveFixtures();

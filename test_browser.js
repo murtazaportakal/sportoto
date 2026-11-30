@@ -1,15 +1,12 @@
-const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),http=require('node:http');
+const assert=require('node:assert/strict'),fs=require('node:fs');
 const {chromium}=require('playwright-core');
-const {FeatureEngineering}=require('./ml/feature_engineering');
+const {FeatureEngineering:currentFeatures}=require('./ml/feature_engineering');
+const {FeatureEngineering:legacyFeatures}=require('./ml/baseline_v1_feature_engineering');
 const {PredictionEngine}=require('./ml/prediction_engine');
-const root=path.resolve('_site'),base=require('./data/live.json');
-const server=http.createServer((request,response)=>{
-  const relative=decodeURIComponent(new URL(request.url,'http://localhost').pathname);
-  const file=path.resolve(root,'.'+(relative==='/'?'/index.html':relative));
-  if(!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){response.writeHead(404);response.end();return;}
-  const type={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json'}[path.extname(file)]||'application/octet-stream';
-  response.writeHead(200,{'Content-Type':type});fs.createReadStream(file).pipe(response);
-});
+const {createPreviewServer}=require('./serve');
+const base=require('./data/live.json');
+const FeatureEngineering=base.model.version==='baseline-v1'?legacyFeatures:currentFeatures;
+const server=createPreviewServer();
 (async()=>{
   let browser;
   try {
@@ -121,6 +118,16 @@ const server=http.createServer((request,response)=>{
     assert.equal(await page.locator('#copy-ticket').isDisabled(),true);
     assert.equal(await page.locator('#download-ticket').isDisabled(),true);
     assert.match(await page.locator('#ticket-availability').textContent(),/Coupon unavailable/);
+    payload=structuredClone(base);
+    payload.model=require('./data/baseline_comparison.json').candidate;
+    await page.reload();
+    await page.waitForFunction(()=>document.querySelector('#model-status').textContent.includes('baseline-v1')&&document.querySelector('#data-freshness').textContent.includes('Last synced:'));
+    const legacyVectors=legacyFeatures.buildAllFeatureVectors(payload.teams,[]);
+    const first=payload.fixtures[0];
+    if(legacyVectors[first.home]&&legacyVectors[first.away]) {
+      const expected=PredictionEngine.predictMatchOutcome(legacyVectors[first.home],legacyVectors[first.away],legacyFeatures,null,null,payload.model.params);
+      assert.equal((await page.locator('#sportoto-table-body tr').first().locator('td').nth(3).textContent()).trim(),(expected.win*100).toFixed(1)+'%');
+    }
     assert.deepEqual(errors,[]);
     console.log('Passed: rendered Chrome loading, prediction parity, search, EN/TR, mobile layout, saved preferences, pricing validation, copy/download/fallback, incomplete-ticket guards and diagnostic/refresh failure states.');
   } finally {if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}

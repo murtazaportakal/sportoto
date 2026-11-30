@@ -5,4 +5,9 @@ function embedBrowserModel(html,model) {
   const json=JSON.stringify(model).replace(/</g,'\\u003c');
   return html.replace(marker,()=>'<script type="application/json" id="initial-model">'+json+'</script>');
 }
-module.exports={embedBrowserModel};
+function browserScript(file,source) {
+  return file==='ml/baseline_v1_feature_engineering.js'
+    ? 'const BaselineV1FeatureEngineering=(()=>{\n'+source+'\nreturn FeatureEngineering;\n})();'
+    : source;
+}
+module.exports={embedBrowserModel,browserScript};

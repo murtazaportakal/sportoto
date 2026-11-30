@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
     loadSavedModel() {
       try {
         const model=JSON.parse(document.getElementById('initial-model')?.textContent||'null'),p=model?.params;
-        if(typeof model?.version==='string'&&p&&[p.sigmoidScale,p.drawBase,p.homeAdvantageBoost].every(Number.isFinite)&&p.sigmoidScale>0&&p.drawBase>0&&p.drawBase<1&&p.homeAdvantageBoost>=0&&p.homeAdvantageBoost<=.2){this.currentParams={...p};this.modelVersion=model.version;}
+        if(typeof model?.version==='string'&&p&&[p.sigmoidScale,p.drawBase,p.homeAdvantageBoost].every(Number.isFinite)&&p.sigmoidScale>0&&p.drawBase>0&&p.drawBase<1&&p.homeAdvantageBoost>=0&&p.homeAdvantageBoost<=.2){this.currentParams={...p};this.modelVersion=model.version;this.featureSource=model.featureSource;}
       } catch { /* A missing preview model stays explicitly unverified. */ }
     },
     loadPreferences() {
@@ -95,7 +95,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if(!response.ok)throw new Error('Data update unavailable');
         const data=LiveData.validate(await response.json());
         if(this.updatedAt&&Date.parse(data.updatedAt)<Date.parse(this.updatedAt))throw new Error('Older update ignored');
-        this.activeTeams=data.teams;this.activeFixtures=data.fixtures;this.currentParams={...data.model.params};this.modelVersion=data.model.version;this.round=data.round;this.updatedAt=data.updatedAt;this.refreshError=false;
+        this.activeTeams=data.teams;this.activeFixtures=data.fixtures;this.currentParams={...data.model.params};this.modelVersion=data.model.version;this.featureSource=data.model.featureSource;this.round=data.round;this.updatedAt=data.updatedAt;this.refreshError=false;
         const badge=document.querySelector?.('#predictions .section-tag');if(badge)badge.textContent=data.round.name;
         if(render)this.runPredictions();
       } catch(error){this.refreshError=true;console.warn('Keeping last available dataset:',error.message);}
@@ -113,12 +113,13 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     runPredictions() {
       const teams=this.activeTeams||TEAMS_DATA,fixtures=this.activeFixtures||FIXTURES_DATA;
-      this.featureVectors=FeatureEngineering.buildAllFeatureVectors(teams,[]);
+      const features=this.modelVersion==='baseline-v1'||this.featureSource==='ml/baseline_v1_feature_engineering.js'?BaselineV1FeatureEngineering:FeatureEngineering;
+      this.featureVectors=features.buildAllFeatureVectors(teams,[]);
       this.predictions=fixtures.map(fixture=>{
         const home=teams.find(t=>t.code===fixture.home),away=teams.find(t=>t.code===fixture.away);
         const names={homeTeam:this.language==='tr'?fixture.homeName:(home?.name||fixture.homeName),awayTeam:this.language==='tr'?fixture.awayName:(away?.name||fixture.awayName),homeLocal:fixture.homeName,awayLocal:fixture.awayName};
         if(!home||!away)return {id:fixture.id,unavailable:true,homeTeam:fixture.homeName,awayTeam:fixture.awayName,homeLocal:fixture.homeName,awayLocal:fixture.awayName,kickoff:fixture.kickoff};
-        const outcome=PredictionPipeline.predict({fixture,vectors:this.featureVectors,params:this.currentParams,asOf:this.updatedAt||new Date().toISOString()},FeatureEngineering,PredictionEngine).probabilities;
+        const outcome=PredictionPipeline.predict({fixture,vectors:this.featureVectors,params:this.currentParams,asOf:this.updatedAt||new Date().toISOString()},features,PredictionEngine).probabilities;
         return {probabilities:outcome,pick:PredictionEngine.pickOutcome(outcome),usesEstimatedInputs:!!(home.dataQuality?.estimatedFields?.length||away.dataQuality?.estimatedFields?.length),id:fixture.id,...names,kickoff:fixture.kickoff,
           homeWin:(outcome.win*100).toFixed(1),draw:(outcome.draw*100).toFixed(1),awayWin:(outcome.loss*100).toFixed(1),h2h:null,homeStreak:null,awayStreak:null,differential:outcome.differential.toFixed(3)};
       });
