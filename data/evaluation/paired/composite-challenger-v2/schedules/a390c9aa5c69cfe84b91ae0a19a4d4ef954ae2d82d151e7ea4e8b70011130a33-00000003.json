@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "dceb9fc5-59e2-4031-5237-08def4816f89",
+  "roundId": 1545,
+  "home": "COR",
+  "away": "KOC",
+  "kickoff": "2026-11-29T10:30:00.000Z",
+  "kickoffRaw": "2026-11-29T13:30:00",
+  "status": "final",
+  "observedAt": "2026-11-30T15:29:58.727Z",
+  "revision": 3,
+  "stateHash": "f5fd7ad5d1392fd0ff095d247e2728dd9c9d737fc0ae8a813c7b8595a3674fcb"
+}

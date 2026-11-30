@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "fa0c431d-b8e5-4d2f-5232-08def4816f89",
+  "roundId": 1545,
+  "home": "GAZ",
+  "away": "AME",
+  "kickoff": "2026-11-28T16:00:00.000Z",
+  "kickoffRaw": "2026-11-28T19:00:00",
+  "status": "final",
+  "observedAt": "2026-11-29T13:06:41.941Z",
+  "revision": 2,
+  "stateHash": "aa12e6fed2938b9704315dc7dd32793547ec8b493e96d13ba8406e9cde408e16"
+}

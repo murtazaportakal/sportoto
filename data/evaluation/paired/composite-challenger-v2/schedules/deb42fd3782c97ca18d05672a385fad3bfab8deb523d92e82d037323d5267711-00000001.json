@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "69d36487-6318-45b9-71e5-08def489a5a2",
+  "roundId": 1546,
+  "home": "BAR",
+  "away": "ATM",
+  "kickoff": "2026-12-02T20:30:00.000Z",
+  "kickoffRaw": "2026-12-02T23:30:00",
+  "status": "unconfirmed",
+  "observedAt": "2026-11-29T13:06:38.087Z",
+  "revision": 1,
+  "stateHash": "15b0b1bed4607166883967d41bcfaa62a6d50f1ed5ffacedba921801fb806332"
+}

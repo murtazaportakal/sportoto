@@ -94,7 +94,7 @@ async function syncInto(directory) {
     }
 
     // 6. Automatically run auto_stats_update.js to refresh live ESPN ratings
-    console.log("3. Triggering live stats update from ESPN across all 6 leagues...");
+    console.log("3. Refreshing league standings from ESPN...");
     const sources = await require('./auto_stats_update.js').updateStats(path.join(directory, 'data'));
     delete require.cache[require.resolve(dataFile)];
     const refreshedTeams=require(dataFile).TEAMS_DATA;

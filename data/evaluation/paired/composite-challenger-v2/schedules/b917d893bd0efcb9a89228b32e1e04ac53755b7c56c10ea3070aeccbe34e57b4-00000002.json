@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "475f09df-cd76-471b-5742-08def9453ab4",
+  "roundId": 1545,
+  "home": "ARS",
+  "away": "MCI",
+  "kickoff": "2026-11-29T16:30:00.000Z",
+  "kickoffRaw": "2026-11-29T19:30:00",
+  "status": "final",
+  "observedAt": "2026-11-30T15:29:58.727Z",
+  "revision": 2,
+  "stateHash": "6504195b3e22c18902c20a5aa46c0e3e3e408331836f6dd1f93765bdace13d20"
+}

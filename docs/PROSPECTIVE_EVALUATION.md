@@ -2,8 +2,6 @@
 
 Implemented 7 November 2026. The active baseline remains unvalidated. This completes the software needed to collect paired evidence; future results and a favorable independent review are still required.
 
-Release verification: commit 32c2526 passed Reliability checks run 42407946471 and real sync/deployment run 42407946592. The remote sync found all 15 paired records already present, with no pause or capture exclusions. Original and paired forecast/input/code artifacts were unchanged. The generated report's evidence hash matched when recomputed on Windows after the Linux runner, and the hosted snapshot matched repository data and rendered 15 rows in Chrome. Verification evidence is retained in data/remote_release.json.
-
 ## Frozen comparison
 
 data/prospective_experiment.json declares the incumbent, compatible live-composite challenger, simple standings-rating baseline and uniform reference. The challenger is a diagnostic-grid hypothesis, not a validated replacement. Daily tuning never edits it. The simple baseline uses the same snapshot's standings-derived rating, a declared rating scale/home adjustment and constant draw probability. It is also an unvalidated heuristic.
@@ -26,7 +24,7 @@ Every scheduled sync updates current observations and revisits previously record
 
 Independent test review and league/class review default to pending. A reviewer can supply review.json in the experiment directory with dataHash, protocolHash, approvedBy, reviewedAt, independentTestReview and leagueAndClassReview. Review time must follow the evidence's result observations. dataHash binds the scored forecast/result artifacts, protocol and evaluationCodeHash, using normalized line endings for a stable cross-platform code fingerprint. Result corrections and evaluation-code changes invalidate earlier approval. A reviewer must verify the actual sample, artifacts and approving person's identity separately. These fields retain an audit record; they do not authenticate a person. Never fabricate approvals or delete an unfavorable experiment.
 
-After an approved comparison, archive the incumbent configuration, retain its checksum/evidence reference, apply the candidate in a reviewed change, rerun tests/browser checks and deploy. Restore the archived configuration with a fresh snapshot if rollback is needed. No approval is implied by passing a sample threshold or by a diagnostic fit score.
+After an approved comparison, archive the incumbent configuration, retain its checksum/evidence reference, apply the candidate in a reviewed change, rerun tests and browser checks, and regenerate the local snapshot. Restore the archived configuration with a fresh snapshot if rollback is needed. No approval is implied by passing a sample threshold or by a diagnostic fit score.
 
 ## Club kickoff coverage
 

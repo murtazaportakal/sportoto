@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "039e679a-1c0a-4a27-5411-08df4d7fac32",
+  "roundId": 1546,
+  "home": "BAY",
+  "away": "UNKNOWN",
+  "kickoff": null,
+  "kickoffRaw": "2026-12-01T22:45:00",
+  "status": "unconfirmed",
+  "observedAt": "2026-11-29T13:06:38.087Z",
+  "revision": 1,
+  "stateHash": "8995a6113319812b819e98b519f48e67ba5b48f054b8b50052a42d0c21847470"
+}

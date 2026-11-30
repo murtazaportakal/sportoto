@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "evaluationType": "prospective-paired-live-models",
+  "experimentId": "composite-challenger-v2",
+  "provider": "sportoto",
+  "providerId": "69d36487-6318-45b9-71e5-08def489a5a2",
+  "roundId": 1546,
+  "fixture": {
+    "id": 13,
+    "providerId": "69d36487-6318-45b9-71e5-08def489a5a2",
+    "roundId": 1546,
+    "leagueId": 44,
+    "home": "BAR",
+    "away": "ATM",
+    "homeName": "Barcelona",
+    "awayName": "Atletico Madrid",
+    "kickoffRaw": "2026-12-02T23:30:00",
+    "kickoff": "2026-12-02T20:30:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "esp.1",
+      "matchId": "401882700",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202",
+      "fetchedAt": "2026-11-29T13:06:37.983Z",
+      "rawKickoff": "2026-12-02T20:30Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-11-29T13:06:38.087Z",
+  "protocolHash": "3741b5d8ffb254c43f2ce5c22e5ed3f708606b1beb796152ed6e9eb660bdd0ec",
+  "codeHash": "6551b031f4ebc1b66445f1fb6881af2dc37f2e5d359529a98e639c803c8a0a30",
+  "inputHash": "4a7eec7ff48f0f632390bf76c2c5af15fc1ab31f65b5c90576139d8dc24109fb",
+  "predictions": {
+    "incumbent": {
+      "win": 0.6169323553653749,
+      "draw": 0.16698680407266278,
+      "loss": 0.21608084056196217,
+      "differential": 0.14767851754385974
+    },
+    "candidate": {
+      "win": 0.6258389189257254,
+      "draw": 0.1669868040726628,
+      "loss": 0.2071742770016119,
+      "differential": 0.14767851754385974
+    },
+    "baseline": {
+      "win": 0.5453761228001102,
+      "draw": 0.26,
+      "loss": 0.19462387719988988
+    },
+    "uniform": {
+      "win": 0.3333333333333333,
+      "draw": 0.3333333333333333,
+      "loss": 0.3333333333333333
+    }
+  },
+  "policy": "first-eligible-paired-observation-after-protocol-registration"
+}

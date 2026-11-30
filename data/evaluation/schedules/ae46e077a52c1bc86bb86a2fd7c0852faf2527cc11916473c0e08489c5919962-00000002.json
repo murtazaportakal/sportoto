@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "700933ac-7b16-40d5-5233-08def4816f89",
+  "roundId": 1545,
+  "home": "EYU",
+  "away": "IBFK",
+  "kickoff": "2026-11-29T13:00:00.000Z",
+  "kickoffRaw": "2026-11-29T16:00:00",
+  "status": "unverified-secondary-status",
+  "observedAt": "2026-11-29T13:06:38.239Z",
+  "revision": 2,
+  "stateHash": "1497d6365f44e4c178bce5b9fc8da81e38329adcb336526b1ffb7673267e50d0"
+}

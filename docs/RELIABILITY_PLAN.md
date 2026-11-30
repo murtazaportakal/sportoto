@@ -9,7 +9,7 @@ Prepared 7 November 2026. Scope remains weekly Sportoto probabilities, coupons a
 - Browser-only H2H/form adjustments differ from the tuner. Rest uses wall-clock time and old results can be labelled current form.
 - The close-win-probability rule recommends draws that are not the highest probability.
 - Nightly tuning and the browser tuning button automatically apply same-sample fitted parameters.
-- Current tests use a DOM stub, not a rendered browser or remote GitHub runner.
+- Initial tests used a DOM stub.
 
 ## Phase 1 — consistent and honest baseline (implement first)
 
@@ -72,7 +72,7 @@ The implementation and hosted release for phases 1–5 are operational. Current 
 | 2 | Immutable forecasts, exact replay, schedule/result revisions, timestamp checks, staged sync/recovery, verified UEFA/ESPN UTC matching, original and paired captures | A real capture-to-settlement cycle; unsupported competitions/teams need sourced identity and kickoff coverage |
 | 3 | Results-only chronological model, whole-date cutoffs, rolling history coverage, season resets, development/validation/test split, expanding-window folds, frozen protocol | New independent prospective test evidence; complete fixture history before enabling rest/fatigue or live historical modifiers |
 | 4 | Research baselines/calibration and frozen prospective incumbent/candidate/rating/uniform records; exact shared inputs/cutoff, paired settlement/metrics/intervals and evidence-bound reviews | At least 500 paired prospective settled matches and 100 per reported league; favorable reviewed evidence; timestamped bookmaker snapshots only if comparing odds |
-| 5 | Push/PR CI, real remote sync and Pages deployment, local/hosted Chrome verification, visible coverage/model/freshness, health/drift reports, failure artifacts, release gate and recovery runbook | Any future model promotion requires approved evidence and rollback review; personal failure-notification settings remain account-managed |
+| 5 | Live data sync and local Chrome verification, visible coverage/model/freshness, health/drift reports, failure artifacts, release gate and recovery runbook | Any future model promotion requires approved evidence and rollback review; personal failure-notification settings remain account-managed |
 
 ### Final local verification (7 November 2026)
 
@@ -80,11 +80,9 @@ The real staged sync succeeded with TLS verification enabled and refreshed six c
 
 The frozen results-only experiment evaluated 137 reserved matches. Candidate log loss is 1.01356 versus 0.99611 for the rating baseline, and all paired 95% confidence intervals cross zero. Candidate draw recall is zero. This unfavorable result is retained; no model was promoted. The reserved data was previously available to diagnostics and exercised during implementation, so it is not independent prospective evidence.
 
-Remote verification: implementation commit 6891fca passed Reliability checks run 42405370192 and Spor Toto Auto-Sync run 42405370209. Pages is enabled at https://murtazaportakal.github.io/sportoto/. An unmocked Chrome visit rendered 15 supported rows and loaded baseline-v1. The hosted snapshot hash matched repository data. Full evidence is in data/remote_release.json; the screenshot is retained locally in test-results/hosted-site.png. The workflow's next sync recognized all 15 forecasts as existing and did not overwrite them.
-
 The progress notes below describe earlier milestones; the table above supersedes their earlier planned/unfinished status for work now implemented.
 
-Paired-pipeline release: commit 32c2526 passed remote CI (42407946471) and real sync/Pages deployment (42407946592). There are 15 original forecasts and a separate 15-match paired cohort, zero settled matches, and no promotion. Both cohorts' immutable artifacts were preserved, Windows/Linux evaluation hashes matched, and the hosted site passed an unmocked Chrome check. Remaining validation work is a real settlement cycle, the required paired sample, favorable comparison evidence and independent/class/league review; see PROSPECTIVE_EVALUATION.md.
+Paired-pipeline validation preserved both cohorts? immutable artifacts and confirmed matching Windows/Linux evaluation hashes. At validation time there were 15 original forecasts, a separate 15-match paired cohort, zero settled matches, and no promotion. See PROSPECTIVE_EVALUATION.md for settlement and review requirements.
 
 ### Phase 1 verification evidence
 
@@ -94,7 +92,7 @@ Active settings are frozen in data/active_model.json with validationStatus unval
 
 ### Automatic freshness requirement and implementation
 
-No per-opening manual updates: the browser loads one cache-safe live snapshot on startup, polls every five minutes while visible and refreshes on tab return. It preserves the last valid data and displays stale/failed status. The workflow refreshes every 30 minutes and explicitly deploys Pages after tests. Scheduled execution is not a real-time guarantee. The first live snapshot was produced successfully from existing providers; automated tests cover schema validation, atomic publication failure, refresh success/failure, stale state and rollback rejection. Hosting must be enabled once and remote execution still needs verification. This mutable display snapshot is not an immutable pre-match evaluation record.
+No per-opening manual updates: the browser loads one cache-safe live snapshot on startup, polls every five minutes while visible and refreshes on tab return. It preserves the last valid data and displays stale/failed status. Run `npm run sync` to refresh the local snapshot or configure the optional Windows scheduled task. The first live snapshot was produced successfully from existing providers; automated tests cover schema validation, atomic publication failure, refresh success/failure, stale state and rollback rejection. This mutable display snapshot is not an immutable pre-match evaluation record.
 
 ### Phase 2 recording progress
 

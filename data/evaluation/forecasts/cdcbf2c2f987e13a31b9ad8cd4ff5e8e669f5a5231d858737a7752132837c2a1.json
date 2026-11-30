@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "featureSchemaVersion": "team-composite-v1",
+  "pipelineVersion": "live-composite-v1",
+  "provider": "sportoto",
+  "providerId": "c5c668f1-f4cf-4a79-574d-08def9453ab4",
+  "roundId": 1546,
+  "fixture": {
+    "id": 11,
+    "providerId": "c5c668f1-f4cf-4a79-574d-08def9453ab4",
+    "roundId": 1546,
+    "leagueId": 36,
+    "home": "NEW",
+    "away": "MUN",
+    "homeName": "Newcastle United",
+    "awayName": "Manchester United",
+    "kickoffRaw": "2026-12-02T23:15:00",
+    "kickoff": "2026-12-02T20:15:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "eng.1",
+      "matchId": "401879217",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
+      "fetchedAt": "2026-11-29T13:06:37.983Z",
+      "rawKickoff": "2026-12-02T20:15Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-11-29T13:06:38.087Z",
+  "inputHash": "4a7eec7ff48f0f632390bf76c2c5af15fc1ab31f65b5c90576139d8dc24109fb",
+  "codeHash": "25758b201698c4d94a2d7ba84e2137d9c0c915f968425ef0d3c5ed245692c607",
+  "model": {
+    "version": "composite-v2",
+    "validationStatus": "unvalidated",
+    "contextPolicy": "disabled-pending-temporal-validation",
+    "params": {
+      "sigmoidScale": 5.5,
+      "drawBase": 0.28,
+      "drawGapThreshold": 4,
+      "homeAdvantageBoost": 0.05
+    }
+  },
+  "probabilities": {
+    "win": 0.44011921305460255,
+    "draw": 0.2533401795936097,
+    "loss": 0.3065406073517878,
+    "differential": 0.02858755263157893
+  },
+  "pick": "1",
+  "policy": "first-eligible-observation-before-explicit-kickoff"
+}

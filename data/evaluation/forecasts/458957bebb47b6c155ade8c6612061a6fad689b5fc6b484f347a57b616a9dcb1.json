@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "featureSchemaVersion": "team-composite-v1",
+  "pipelineVersion": "live-composite-v1",
+  "provider": "sportoto",
+  "providerId": "7db107b7-138d-4e5d-71e7-08def489a5a2",
+  "roundId": 1546,
+  "fixture": {
+    "id": 12,
+    "providerId": "7db107b7-138d-4e5d-71e7-08def489a5a2",
+    "roundId": 1546,
+    "leagueId": 44,
+    "home": "RSO",
+    "away": "RMA",
+    "homeName": "Real Sociedad",
+    "awayName": "Real Madrid",
+    "kickoffRaw": "2026-12-02T21:00:00",
+    "kickoff": "2026-12-02T18:00:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "esp.1",
+      "matchId": "401882698",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202",
+      "fetchedAt": "2026-11-29T13:06:37.983Z",
+      "rawKickoff": "2026-12-02T18:00Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-11-29T13:06:38.087Z",
+  "inputHash": "4a7eec7ff48f0f632390bf76c2c5af15fc1ab31f65b5c90576139d8dc24109fb",
+  "codeHash": "25758b201698c4d94a2d7ba84e2137d9c0c915f968425ef0d3c5ed245692c607",
+  "model": {
+    "version": "composite-v2",
+    "validationStatus": "unvalidated",
+    "contextPolicy": "disabled-pending-temporal-validation",
+    "params": {
+      "sigmoidScale": 5.5,
+      "drawBase": 0.28,
+      "drawGapThreshold": 4,
+      "homeAdvantageBoost": 0.05
+    }
+  },
+  "probabilities": {
+    "win": 0.21235229827418262,
+    "draw": 0.11474055765334544,
+    "loss": 0.672907144072472,
+    "differential": -0.25489029824561416
+  },
+  "pick": "2",
+  "policy": "first-eligible-observation-before-explicit-kickoff"
+}

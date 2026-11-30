@@ -4,13 +4,13 @@
   "modelFamily": "live-composite-v1",
   "experimentId": "composite-challenger-v1",
   "protocolHash": "f6a9d062cf8c333a746f3b2af21fbcc3b0740300674971cb4ebb7d1ee510f380",
-  "dataHash": "fc21b643863b9535aee8a909731657425571c097bbfbf0055e9b071cfcbadb9e",
+  "dataHash": "969c704174a070a1075eaff57f870b3311e0db02eda89ee299994b231097b9fd",
   "evaluationCodeHash": "6c1badf3d0ae88153f74b0d604fb9af1a3c9e57b4b3f528a437c880acce22bb2",
   "registeredAt": "2026-11-07T19:40:38.847Z",
   "totalForecasts": 44,
-  "evaluated": 29,
+  "evaluated": 42,
   "excluded": {
-    "awaiting-confirmed-final": 15
+    "awaiting-confirmed-final": 2
   },
   "candidateVersion": "composite-shadow-v1",
   "incumbentVersion": "baseline-v1",
@@ -18,10 +18,10 @@
   "baselineVersion": "standings-rating-v1",
   "identicalFixtureSet": true,
   "candidate": {
-    "count": 29,
-    "accuracy": 0.5517241379310345,
-    "logLoss": 0.9733139668259118,
-    "brierScore": 0.5665372789086451,
+    "count": 42,
+    "accuracy": 0.5,
+    "logLoss": 1.0062289707806518,
+    "brierScore": 0.5914002319779799,
     "classOrder": [
       "1",
       "X",
@@ -29,24 +29,24 @@
     ],
     "confusionMatrix": [
       [
-        13,
+        15,
         0,
-        0
+        1
       ],
       [
-        3,
-        0,
-        2
-      ],
-      [
-        8,
+        5,
         0,
         3
+      ],
+      [
+        12,
+        0,
+        6
       ]
     ],
     "recall": {
-      "1": 1,
-      "2": 0.2727272727272727,
+      "1": 0.9375,
+      "2": 0.3333333333333333,
       "X": 0
     },
     "calibration": {
@@ -68,30 +68,30 @@
         {
           "lower": 0.2,
           "upper": 0.3,
-          "count": 2,
-          "meanProbability": 0.2777362984069597,
+          "count": 3,
+          "meanProbability": 0.2787650808099958,
           "observedFrequency": 0
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "count": 10,
-          "meanProbability": 0.38209921799085966,
-          "observedFrequency": 0.1
+          "count": 16,
+          "meanProbability": 0.3780152724546266,
+          "observedFrequency": 0.1875
         },
         {
           "lower": 0.4,
           "upper": 0.5,
-          "count": 9,
-          "meanProbability": 0.4345462370205174,
-          "observedFrequency": 0.5555555555555556
+          "count": 13,
+          "meanProbability": 0.42809343572461184,
+          "observedFrequency": 0.38461538461538464
         },
         {
           "lower": 0.5,
           "upper": 0.6,
-          "count": 6,
-          "meanProbability": 0.549266590630894,
-          "observedFrequency": 0.8333333333333334
+          "count": 7,
+          "meanProbability": 0.549574544603122,
+          "observedFrequency": 0.7142857142857143
         },
         {
           "lower": 0.6,
@@ -110,8 +110,8 @@
         {
           "lower": 0.8,
           "upper": 0.9,
-          "count": 2,
-          "meanProbability": 0.8257040882541378,
+          "count": 3,
+          "meanProbability": 0.8244919267476997,
           "observedFrequency": 1
         },
         {
@@ -133,296 +133,44 @@
         {
           "lower": 0.1,
           "upper": 0.2,
-          "count": 1,
-          "meanProbability": 0.11895300380282128,
+          "count": 2,
+          "meanProbability": 0.11431847669610382,
           "observedFrequency": 0
         },
         {
           "lower": 0.2,
           "upper": 0.3,
-          "count": 12,
-          "meanProbability": 0.2768694578146201,
-          "observedFrequency": 0.25
+          "count": 15,
+          "meanProbability": 0.2777088598787422,
+          "observedFrequency": 0.4
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "count": 11,
-          "meanProbability": 0.35086211193284284,
-          "observedFrequency": 0.5454545454545454
+          "count": 16,
+          "meanProbability": 0.3489539048351647,
+          "observedFrequency": 0.4375
         },
         {
           "lower": 0.4,
           "upper": 0.5,
-          "count": 1,
-          "meanProbability": 0.43352819727810354,
-          "observedFrequency": 1
-        },
-        {
-          "lower": 0.5,
-          "upper": 0.6,
-          "count": 1,
-          "meanProbability": 0.5414953418528179,
-          "observedFrequency": 0
-        },
-        {
-          "lower": 0.6,
-          "upper": 0.7,
-          "count": 2,
-          "meanProbability": 0.6195971425637234,
-          "observedFrequency": 0.5
-        },
-        {
-          "lower": 0.7,
-          "upper": 0.8,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.8,
-          "upper": 0.9,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.9,
-          "upper": 1,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        }
-      ],
-      "X": [
-        {
-          "lower": 0,
-          "upper": 0.1,
           "count": 3,
-          "meanProbability": 0.07752207875623503,
-          "observedFrequency": 0.3333333333333333
-        },
-        {
-          "lower": 0.1,
-          "upper": 0.2,
-          "count": 7,
-          "meanProbability": 0.16294703481561415,
-          "observedFrequency": 0.14285714285714285
-        },
-        {
-          "lower": 0.2,
-          "upper": 0.3,
-          "count": 19,
-          "meanProbability": 0.25161006465147884,
-          "observedFrequency": 0.15789473684210525
-        },
-        {
-          "lower": 0.3,
-          "upper": 0.4,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.4,
-          "upper": 0.5,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.5,
-          "upper": 0.6,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.6,
-          "upper": 0.7,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.7,
-          "upper": 0.8,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.8,
-          "upper": 0.9,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.9,
-          "upper": 1,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        }
-      ]
-    },
-    "calibrationError": 0.15210341337272695
-  },
-  "incumbent": {
-    "count": 29,
-    "accuracy": 0.6206896551724138,
-    "logLoss": 0.9585160126461376,
-    "brierScore": 0.5561010343501185,
-    "classOrder": [
-      "1",
-      "X",
-      "2"
-    ],
-    "confusionMatrix": [
-      [
-        13,
-        0,
-        0
-      ],
-      [
-        2,
-        0,
-        3
-      ],
-      [
-        6,
-        0,
-        5
-      ]
-    ],
-    "recall": {
-      "1": 1,
-      "2": 0.45454545454545453,
-      "X": 0
-    },
-    "calibration": {
-      "1": [
-        {
-          "lower": 0,
-          "upper": 0.1,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.1,
-          "upper": 0.2,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.2,
-          "upper": 0.3,
-          "count": 2,
-          "meanProbability": 0.25417867483983747,
-          "observedFrequency": 0
-        },
-        {
-          "lower": 0.3,
-          "upper": 0.4,
-          "count": 9,
-          "meanProbability": 0.37792928020526984,
-          "observedFrequency": 0
-        },
-        {
-          "lower": 0.4,
-          "upper": 0.5,
-          "count": 9,
-          "meanProbability": 0.43540070872685216,
-          "observedFrequency": 0.5555555555555556
-        },
-        {
-          "lower": 0.5,
-          "upper": 0.6,
-          "count": 6,
-          "meanProbability": 0.552531328909869,
-          "observedFrequency": 0.8333333333333334
-        },
-        {
-          "lower": 0.6,
-          "upper": 0.7,
-          "count": 1,
-          "meanProbability": 0.610637910124479,
-          "observedFrequency": 1
-        },
-        {
-          "lower": 0.7,
-          "upper": 0.8,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.8,
-          "upper": 0.9,
-          "count": 2,
-          "meanProbability": 0.857223617771297,
-          "observedFrequency": 1
-        },
-        {
-          "lower": 0.9,
-          "upper": 1,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        }
-      ],
-      "2": [
-        {
-          "lower": 0,
-          "upper": 0.1,
-          "count": 2,
-          "meanProbability": 0.0807555836016346,
-          "observedFrequency": 0
-        },
-        {
-          "lower": 0.1,
-          "upper": 0.2,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
-        },
-        {
-          "lower": 0.2,
-          "upper": 0.3,
-          "count": 9,
-          "meanProbability": 0.26536178334235133,
-          "observedFrequency": 0.2222222222222222
-        },
-        {
-          "lower": 0.3,
-          "upper": 0.4,
-          "count": 13,
-          "meanProbability": 0.3463700888382016,
-          "observedFrequency": 0.46153846153846156
-        },
-        {
-          "lower": 0.4,
-          "upper": 0.5,
-          "count": 2,
-          "meanProbability": 0.4334339609412912,
+          "meanProbability": 0.42325550279582785,
           "observedFrequency": 1
         },
         {
           "lower": 0.5,
           "upper": 0.6,
-          "count": 1,
-          "meanProbability": 0.5684206688100109,
+          "count": 2,
+          "meanProbability": 0.548131196089181,
           "observedFrequency": 0
         },
         {
           "lower": 0.6,
           "upper": 0.7,
-          "count": 2,
-          "meanProbability": 0.6499992033994668,
-          "observedFrequency": 0.5
+          "count": 3,
+          "meanProbability": 0.6161132328513322,
+          "observedFrequency": 0.6666666666666666
         },
         {
           "lower": 0.7,
@@ -451,22 +199,22 @@
           "lower": 0,
           "upper": 0.1,
           "count": 4,
-          "meanProbability": 0.07892146019388209,
+          "meanProbability": 0.07520367073612381,
           "observedFrequency": 0.25
         },
         {
           "lower": 0.1,
           "upper": 0.2,
-          "count": 7,
-          "meanProbability": 0.16651345971911752,
-          "observedFrequency": 0.14285714285714285
+          "count": 10,
+          "meanProbability": 0.15729961704169607,
+          "observedFrequency": 0.2
         },
         {
           "lower": 0.2,
           "upper": 0.3,
-          "count": 18,
-          "meanProbability": 0.23679190012905613,
-          "observedFrequency": 0.16666666666666666
+          "count": 28,
+          "meanProbability": 0.2524035447017365,
+          "observedFrequency": 0.17857142857142858
         },
         {
           "lower": 0.3,
@@ -519,13 +267,13 @@
         }
       ]
     },
-    "calibrationError": 0.1553047260868348
+    "calibrationError": 0.126010951931561
   },
-  "baseline": {
-    "count": 29,
-    "accuracy": 0.6896551724137931,
-    "logLoss": 0.945635765582375,
-    "brierScore": 0.5571252415483995,
+  "incumbent": {
+    "count": 42,
+    "accuracy": 0.5476190476190477,
+    "logLoss": 0.9955624341937375,
+    "brierScore": 0.5841604054709518,
     "classOrder": [
       "1",
       "X",
@@ -533,24 +281,24 @@
     ],
     "confusionMatrix": [
       [
-        13,
+        15,
         0,
-        0
-      ],
-      [
-        1,
-        0,
-        4
+        1
       ],
       [
         4,
         0,
-        7
+        4
+      ],
+      [
+        10,
+        0,
+        8
       ]
     ],
     "recall": {
-      "1": 1,
-      "2": 0.6363636363636364,
+      "1": 0.9375,
+      "2": 0.4444444444444444,
       "X": 0
     },
     "calibration": {
@@ -565,8 +313,260 @@
         {
           "lower": 0.1,
           "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 4,
+          "meanProbability": 0.2657793198667897,
+          "observedFrequency": 0
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 14,
+          "meanProbability": 0.3792786141028984,
+          "observedFrequency": 0.14285714285714285
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 13,
+          "meanProbability": 0.43179810690530085,
+          "observedFrequency": 0.38461538461538464
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 7,
+          "meanProbability": 0.5552458879927161,
+          "observedFrequency": 0.7142857142857143
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 1,
+          "meanProbability": 0.610637910124479,
+          "observedFrequency": 1
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 3,
+          "meanProbability": 0.856053198380009,
+          "observedFrequency": 1
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        }
+      ],
+      "2": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 3,
+          "meanProbability": 0.08136675245836616,
+          "observedFrequency": 0
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 10,
+          "meanProbability": 0.26370817361025495,
+          "observedFrequency": 0.3
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 19,
+          "meanProbability": 0.34133079741249334,
+          "observedFrequency": 0.47368421052631576
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 5,
+          "meanProbability": 0.42936540348045626,
+          "observedFrequency": 0.8
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
           "count": 2,
-          "meanProbability": 0.18258778414434468,
+          "meanProbability": 0.5754273291290426,
+          "observedFrequency": 0
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 3,
+          "meanProbability": 0.6463010313750126,
+          "observedFrequency": 0.6666666666666666
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        }
+      ],
+      "X": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 5,
+          "meanProbability": 0.07587687820125318,
+          "observedFrequency": 0.2
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 12,
+          "meanProbability": 0.1635410962608544,
+          "observedFrequency": 0.16666666666666666
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "count": 25,
+          "meanProbability": 0.24012634207491548,
+          "observedFrequency": 0.2
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.9,
+          "upper": 1,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        }
+      ]
+    },
+    "calibrationError": 0.1172143926060749
+  },
+  "baseline": {
+    "count": 42,
+    "accuracy": 0.5714285714285714,
+    "logLoss": 0.9954613215298187,
+    "brierScore": 0.5928928604110786,
+    "classOrder": [
+      "1",
+      "X",
+      "2"
+    ],
+    "confusionMatrix": [
+      [
+        14,
+        0,
+        2
+      ],
+      [
+        3,
+        0,
+        5
+      ],
+      [
+        8,
+        0,
+        10
+      ]
+    ],
+    "recall": {
+      "1": 0.875,
+      "2": 0.5555555555555556,
+      "X": 0
+    },
+    "calibration": {
+      "1": [
+        {
+          "lower": 0,
+          "upper": 0.1,
+          "count": 0,
+          "meanProbability": null,
+          "observedFrequency": null
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "count": 4,
+          "meanProbability": 0.15756227483419202,
           "observedFrequency": 0
         },
         {
@@ -579,29 +579,29 @@
         {
           "lower": 0.3,
           "upper": 0.4,
-          "count": 8,
-          "meanProbability": 0.35778830338327805,
-          "observedFrequency": 0.125
+          "count": 12,
+          "meanProbability": 0.3456590449455959,
+          "observedFrequency": 0.25
         },
         {
           "lower": 0.4,
           "upper": 0.5,
-          "count": 7,
-          "meanProbability": 0.4535424368526119,
-          "observedFrequency": 0.7142857142857143
+          "count": 11,
+          "meanProbability": 0.45808147700510565,
+          "observedFrequency": 0.45454545454545453
         },
         {
           "lower": 0.5,
           "upper": 0.6,
-          "count": 8,
-          "meanProbability": 0.5690691099655796,
-          "observedFrequency": 0.625
+          "count": 10,
+          "meanProbability": 0.557282604853197,
+          "observedFrequency": 0.5
         },
         {
           "lower": 0.6,
           "upper": 0.7,
-          "count": 1,
-          "meanProbability": 0.6875434023225374,
+          "count": 2,
+          "meanProbability": 0.6482908138623096,
           "observedFrequency": 1
         },
         {
@@ -637,44 +637,44 @@
         {
           "lower": 0.1,
           "upper": 0.2,
-          "count": 6,
-          "meanProbability": 0.1582381352789979,
-          "observedFrequency": 0.16666666666666666
+          "count": 7,
+          "meanProbability": 0.15434151232455795,
+          "observedFrequency": 0.14285714285714285
         },
         {
           "lower": 0.2,
           "upper": 0.3,
-          "count": 7,
-          "meanProbability": 0.255993371148791,
-          "observedFrequency": 0.42857142857142855
+          "count": 12,
+          "meanProbability": 0.25140299521431053,
+          "observedFrequency": 0.5833333333333334
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "count": 9,
-          "meanProbability": 0.363827790894858,
-          "observedFrequency": 0.5555555555555556
+          "count": 11,
+          "meanProbability": 0.3631224822261623,
+          "observedFrequency": 0.5454545454545454
         },
         {
           "lower": 0.4,
           "upper": 0.5,
-          "count": 3,
-          "meanProbability": 0.4389464199253663,
-          "observedFrequency": 0.3333333333333333
+          "count": 6,
+          "meanProbability": 0.43368087643928455,
+          "observedFrequency": 0.16666666666666666
         },
         {
           "lower": 0.5,
           "upper": 0.6,
-          "count": 2,
-          "meanProbability": 0.5574122158556554,
-          "observedFrequency": 0.5
+          "count": 3,
+          "meanProbability": 0.5664363749107757,
+          "observedFrequency": 0.6666666666666666
         },
         {
           "lower": 0.6,
           "upper": 0.7,
-          "count": 0,
-          "meanProbability": null,
-          "observedFrequency": null
+          "count": 1,
+          "meanProbability": 0.6304417759309047,
+          "observedFrequency": 1
         },
         {
           "lower": 0.7,
@@ -716,9 +716,9 @@
         {
           "lower": 0.2,
           "upper": 0.3,
-          "count": 29,
+          "count": 42,
           "meanProbability": 0.25999999999999984,
-          "observedFrequency": 0.1724137931034483
+          "observedFrequency": 0.19047619047619047
         },
         {
           "lower": 0.3,
@@ -771,13 +771,13 @@
         }
       ]
     },
-    "calibrationError": 0.1346984556826246
+    "calibrationError": 0.12146972880208746
   },
   "uniform": {
-    "count": 29,
-    "accuracy": 0.4482758620689655,
-    "logLoss": 1.0986122886681102,
-    "brierScore": 0.6666666666666659,
+    "count": 42,
+    "accuracy": 0.38095238095238093,
+    "logLoss": 1.0986122886681093,
+    "brierScore": 0.6666666666666654,
     "classOrder": [
       "1",
       "X",
@@ -785,17 +785,17 @@
     ],
     "confusionMatrix": [
       [
-        13,
+        16,
         0,
         0
       ],
       [
-        5,
+        8,
         0,
         0
       ],
       [
-        11,
+        18,
         0,
         0
       ]
@@ -831,9 +831,9 @@
         {
           "lower": 0.3,
           "upper": 0.4,
-          "count": 29,
-          "meanProbability": 0.3333333333333333,
-          "observedFrequency": 0.4482758620689655
+          "count": 42,
+          "meanProbability": 0.3333333333333335,
+          "observedFrequency": 0.38095238095238093
         },
         {
           "lower": 0.4,
@@ -903,9 +903,9 @@
         {
           "lower": 0.3,
           "upper": 0.4,
-          "count": 29,
-          "meanProbability": 0.3333333333333333,
-          "observedFrequency": 0.3793103448275862
+          "count": 42,
+          "meanProbability": 0.3333333333333335,
+          "observedFrequency": 0.42857142857142855
         },
         {
           "lower": 0.4,
@@ -975,9 +975,9 @@
         {
           "lower": 0.3,
           "upper": 0.4,
-          "count": 29,
-          "meanProbability": 0.3333333333333333,
-          "observedFrequency": 0.1724137931034483
+          "count": 42,
+          "meanProbability": 0.3333333333333335,
+          "observedFrequency": 0.19047619047619047
         },
         {
           "lower": 0.4,
@@ -1023,16 +1023,16 @@
         }
       ]
     },
-    "calibrationError": 0.10727969348659004
+    "calibrationError": 0.09523809523809518
   },
   "byLeague": {
     "6": {
-      "count": 1,
+      "count": 3,
       "candidate": {
-        "count": 1,
+        "count": 3,
         "accuracy": 0,
-        "logLoss": 1.3812859091646457,
-        "brierScore": 0.84168046158194,
+        "logLoss": 1.3814709443676898,
+        "brierScore": 0.862870668194727,
         "classOrder": [
           "1",
           "X",
@@ -1045,19 +1045,19 @@
             0
           ],
           [
-            1,
+            2,
             0,
             0
           ],
           [
-            0,
+            1,
             0,
             0
           ]
         ],
         "recall": {
           "1": null,
-          "2": null,
+          "2": 0,
           "X": 0
         },
         "calibration": {
@@ -1086,8 +1086,8 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 1,
-              "meanProbability": 0.3937684957498506,
+              "count": 2,
+              "meanProbability": 0.39304677597448956,
               "observedFrequency": 0
             },
             {
@@ -1100,9 +1100,9 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.55142226843649,
+              "observedFrequency": 0
             },
             {
               "lower": 0.6,
@@ -1151,15 +1151,15 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.25610515496835273,
+              "observedFrequency": 1
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 1,
-              "meanProbability": 0.3549762504461132,
+              "count": 2,
+              "meanProbability": 0.35814539615863616,
               "observedFrequency": 0
             },
             {
@@ -1216,15 +1216,15 @@
             {
               "lower": 0.1,
               "upper": 0.2,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.19247257659515724,
+              "observedFrequency": 0
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
-              "meanProbability": 0.25125525380403624,
+              "count": 2,
+              "meanProbability": 0.24880782786687433,
               "observedFrequency": 1
             },
             {
@@ -1278,13 +1278,13 @@
             }
           ]
         },
-        "calibrationError": 0.4991631641306425
+        "calibrationError": 0.4991731531773108
       },
       "incumbent": {
-        "count": 1,
+        "count": 3,
         "accuracy": 0,
-        "logLoss": 1.450278780651597,
-        "brierScore": 0.8793578424349977,
+        "logLoss": 1.4370780342134104,
+        "brierScore": 0.897404452623206,
         "classOrder": [
           "1",
           "X",
@@ -1297,19 +1297,19 @@
             0
           ],
           [
-            1,
+            2,
             0,
             0
           ],
           [
-            0,
+            1,
             0,
             0
           ]
         ],
         "recall": {
           "1": null,
-          "2": null,
+          "2": 0,
           "X": 0
         },
         "calibration": {
@@ -1338,8 +1338,8 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 1,
-              "meanProbability": 0.39659905360329306,
+              "count": 2,
+              "meanProbability": 0.39548614100912927,
               "observedFrequency": 0
             },
             {
@@ -1352,9 +1352,9 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.5715332424897991,
+              "observedFrequency": 0
             },
             {
               "lower": 0.6,
@@ -1403,15 +1403,15 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.24882568602138744,
+              "observedFrequency": 1
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 1,
-              "meanProbability": 0.3688960428462731,
+              "count": 2,
+              "meanProbability": 0.37229321964845474,
               "observedFrequency": 0
             },
             {
@@ -1468,15 +1468,15 @@
             {
               "lower": 0.1,
               "upper": 0.2,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.17964107148881345,
+              "observedFrequency": 0
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
-              "meanProbability": 0.2345049035504338,
+              "count": 2,
+              "meanProbability": 0.23222063934241605,
               "observedFrequency": 1
             },
             {
@@ -1530,13 +1530,13 @@
             }
           ]
         },
-        "calibrationError": 0.5103300642997107
+        "calibrationError": 0.5081628967319511
       },
       "baseline": {
-        "count": 1,
+        "count": 3,
         "accuracy": 0,
-        "logLoss": 1.3470736479666092,
-        "brierScore": 0.8253624773766981,
+        "logLoss": 1.3835414272267839,
+        "brierScore": 0.8542133136326973,
         "classOrder": [
           "1",
           "X",
@@ -1549,19 +1549,19 @@
             0
           ],
           [
-            0,
+            1,
             0,
             1
           ],
           [
-            0,
+            1,
             0,
             0
           ]
         ],
         "recall": {
           "1": null,
-          "2": null,
+          "2": 0,
           "X": 0
         },
         "calibration": {
@@ -1597,16 +1597,16 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.40925470242540224,
+              "observedFrequency": 0
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.5069441106550792,
+              "observedFrequency": 0
             },
             {
               "lower": 0.6,
@@ -1655,16 +1655,16 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.2330558893449208,
+              "observedFrequency": 1
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.33074529757459775,
+              "observedFrequency": 0
             },
             {
               "lower": 0.4,
@@ -1727,9 +1727,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
+              "count": 3,
               "meanProbability": 0.26,
-              "observedFrequency": 1
+              "observedFrequency": 0.6666666666666666
             },
             {
               "lower": 0.3,
@@ -1782,16 +1782,16 @@
             }
           ]
         },
-        "calibrationError": 0.49333333333333335
+        "calibrationError": 0.4415431357011287
       }
     },
     "26": {
-      "count": 1,
+      "count": 2,
       "candidate": {
-        "count": 1,
+        "count": 2,
         "accuracy": 0,
-        "logLoss": 1.2196704782028942,
-        "brierScore": 0.7548681538572133,
+        "logLoss": 1.2247824670741851,
+        "brierScore": 0.7577871463859391,
         "classOrder": [
           "1",
           "X",
@@ -1809,7 +1809,7 @@
             0
           ],
           [
-            1,
+            2,
             0,
             0
           ]
@@ -1852,8 +1852,8 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 1,
-              "meanProbability": 0.42312852296028514,
+              "count": 2,
+              "meanProbability": 0.4229379853946278,
               "observedFrequency": 0
             },
             {
@@ -1910,8 +1910,8 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
-              "meanProbability": 0.29532746772966656,
+              "count": 2,
+              "meanProbability": 0.2938254483911712,
               "observedFrequency": 1
             },
             {
@@ -1982,8 +1982,8 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
-              "meanProbability": 0.2815440093100483,
+              "count": 2,
+              "meanProbability": 0.283236566214201,
               "observedFrequency": 0
             },
             {
@@ -2037,13 +2037,13 @@
             }
           ]
         },
-        "calibrationError": 0.4697816881802223
+        "calibrationError": 0.47078303440588587
       },
       "incumbent": {
-        "count": 1,
+        "count": 2,
         "accuracy": 0,
-        "logLoss": 1.1948657023745917,
-        "brierScore": 0.7439891933735949,
+        "logLoss": 1.1990425131932163,
+        "brierScore": 0.7463053201350679,
         "classOrder": [
           "1",
           "X",
@@ -2061,7 +2061,7 @@
             0
           ],
           [
-            1,
+            2,
             0,
             0
           ]
@@ -2104,8 +2104,8 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 1,
-              "meanProbability": 0.43448098197634627,
+              "count": 2,
+              "meanProbability": 0.4341605022285202,
               "observedFrequency": 0
             },
             {
@@ -2169,8 +2169,8 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 1,
-              "meanProbability": 0.3027446093342753,
+              "count": 2,
+              "meanProbability": 0.3014853693048921,
               "observedFrequency": 1
             },
             {
@@ -2234,8 +2234,8 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
-              "meanProbability": 0.26277440868937846,
+              "count": 2,
+              "meanProbability": 0.2643541284665877,
               "observedFrequency": 0
             },
             {
@@ -2289,13 +2289,13 @@
             }
           ]
         },
-        "calibrationError": 0.4648369271104831
+        "calibrationError": 0.46567642046340524
       },
       "baseline": {
-        "count": 1,
+        "count": 2,
         "accuracy": 0,
-        "logLoss": 1.3714760092241636,
-        "brierScore": 0.8609720716567553,
+        "logLoss": 1.3867256016187226,
+        "brierScore": 0.870424308977791,
         "classOrder": [
           "1",
           "X",
@@ -2313,7 +2313,7 @@
             0
           ],
           [
-            1,
+            2,
             0,
             0
           ]
@@ -2356,8 +2356,8 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 1,
-              "meanProbability": 0.48626782800043816,
+              "count": 2,
+              "meanProbability": 0.4900787300933116,
               "observedFrequency": 0
             },
             {
@@ -2414,8 +2414,8 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
-              "meanProbability": 0.25373217199956183,
+              "count": 2,
+              "meanProbability": 0.2499212699066884,
               "observedFrequency": 1
             },
             {
@@ -2486,7 +2486,7 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
+              "count": 2,
               "meanProbability": 0.26,
               "observedFrequency": 0
             },
@@ -2541,16 +2541,16 @@
             }
           ]
         },
-        "calibrationError": 0.4975118853336255
+        "calibrationError": 0.5000524867288744
       }
     },
     "36": {
-      "count": 2,
+      "count": 4,
       "candidate": {
-        "count": 2,
-        "accuracy": 0.5,
-        "logLoss": 1.2716322555704993,
-        "brierScore": 0.7071142124182752,
+        "count": 4,
+        "accuracy": 0.25,
+        "logLoss": 1.4644382557546693,
+        "brierScore": 0.8400328985575779,
         "classOrder": [
           "1",
           "X",
@@ -2563,9 +2563,9 @@
             0
           ],
           [
+            1,
             0,
-            0,
-            1
+            2
           ],
           [
             0,
@@ -2604,16 +2604,16 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 1,
-              "meanProbability": 0.32226077437960066,
+              "count": 2,
+              "meanProbability": 0.31881565744946716,
               "observedFrequency": 0
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.4035753553683003,
+              "observedFrequency": 0
             },
             {
               "lower": 0.5,
@@ -2676,9 +2676,9 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.3164926920227766,
+              "observedFrequency": 0
             },
             {
               "lower": 0.4,
@@ -2690,8 +2690,8 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "count": 1,
-              "meanProbability": 0.5414953418528179,
+              "count": 2,
+              "meanProbability": 0.548131196089181,
               "observedFrequency": 0
             },
             {
@@ -2734,16 +2734,16 @@
             {
               "lower": 0.1,
               "upper": 0.2,
-              "count": 2,
-              "meanProbability": 0.15564430544597452,
-              "observedFrequency": 0.5
+              "count": 3,
+              "meanProbability": 0.14705034001569048,
+              "observedFrequency": 0.6666666666666666
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.27993195260892323,
+              "observedFrequency": 1
             },
             {
               "lower": 0.3,
@@ -2796,13 +2796,13 @@
             }
           ]
         },
-        "calibrationError": 0.37057868750305945
+        "calibrationError": 0.4503236167908555
       },
       "incumbent": {
-        "count": 2,
-        "accuracy": 0.5,
-        "logLoss": 1.2872548655515845,
-        "brierScore": 0.7106800850822534,
+        "count": 4,
+        "accuracy": 0.25,
+        "logLoss": 1.5067459964886876,
+        "brierScore": 0.8606776521928294,
         "classOrder": [
           "1",
           "X",
@@ -2815,9 +2815,9 @@
             0
           ],
           [
+            1,
             0,
-            0,
-            1
+            2
           ],
           [
             0,
@@ -2849,9 +2849,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.296361095340478,
+              "observedFrequency": 0
             },
             {
               "lower": 0.3,
@@ -2863,9 +2863,9 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.41075937458771994,
+              "observedFrequency": 0
             },
             {
               "lower": 0.5,
@@ -2928,9 +2928,9 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.32797080297728515,
+              "observedFrequency": 0
             },
             {
               "lower": 0.4,
@@ -2942,8 +2942,8 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "count": 1,
-              "meanProbability": 0.5684206688100109,
+              "count": 2,
+              "meanProbability": 0.5754273291290426,
               "observedFrequency": 0
             },
             {
@@ -2986,16 +2986,16 @@
             {
               "lower": 0.1,
               "upper": 0.2,
-              "count": 2,
-              "meanProbability": 0.14526801841624293,
-              "observedFrequency": 0.5
+              "count": 3,
+              "meanProbability": 0.13724698401464444,
+              "observedFrequency": 0.6666666666666666
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.26126982243499497,
+              "observedFrequency": 1
             },
             {
               "lower": 0.3,
@@ -3048,13 +3048,13 @@
             }
           ]
         },
-        "calibrationError": 0.3700976299382956
+        "calibrationError": 0.45463635869474067
       },
       "baseline": {
-        "count": 2,
-        "accuracy": 0.5,
-        "logLoss": 0.9451081213300004,
-        "brierScore": 0.5774716909853308,
+        "count": 4,
+        "accuracy": 0.25,
+        "logLoss": 1.1460908846483049,
+        "brierScore": 0.7111057452916661,
         "classOrder": [
           "1",
           "X",
@@ -3067,9 +3067,9 @@
             0
           ],
           [
+            1,
             0,
-            0,
-            1
+            2
           ],
           [
             0,
@@ -3108,9 +3108,9 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.31711729311779774,
+              "observedFrequency": 0
             },
             {
               "lower": 0.4,
@@ -3122,9 +3122,9 @@
             {
               "lower": 0.5,
               "upper": 0.6,
-              "count": 1,
-              "meanProbability": 0.5809197853786473,
-              "observedFrequency": 1
+              "count": 2,
+              "meanProbability": 0.5471244217654508,
+              "observedFrequency": 0.5
             },
             {
               "lower": 0.6,
@@ -3173,9 +3173,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.22667094184774564,
+              "observedFrequency": 0
             },
             {
               "lower": 0.3,
@@ -3187,9 +3187,9 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.42288270688220225,
+              "observedFrequency": 0
             },
             {
               "lower": 0.5,
@@ -3245,9 +3245,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 2,
+              "count": 4,
               "meanProbability": 0.26,
-              "observedFrequency": 0.5
+              "observedFrequency": 0.75
             },
             {
               "lower": 0.3,
@@ -3300,16 +3300,16 @@
             }
           ]
         },
-        "calibrationError": 0.2996934048737842
+        "calibrationError": 0.3266666666666666
       }
     },
     "44": {
-      "count": 1,
+      "count": 2,
       "candidate": {
-        "count": 1,
+        "count": 2,
         "accuracy": 0,
-        "logLoss": 1.459646330311599,
-        "brierScore": 0.8840298324566671,
+        "logLoss": 1.3406017174667957,
+        "brierScore": 0.8205833169701864,
         "classOrder": [
           "1",
           "X",
@@ -3327,14 +3327,14 @@
             0
           ],
           [
-            0,
+            1,
             0,
             0
           ]
         ],
         "recall": {
           "1": null,
-          "2": null,
+          "2": 0,
           "X": 0
         },
         "calibration": {
@@ -3370,9 +3370,9 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.4271615810693143,
+              "observedFrequency": 0
             },
             {
               "lower": 0.5,
@@ -3428,9 +3428,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.294770820384665,
+              "observedFrequency": 1
             },
             {
               "lower": 0.3,
@@ -3500,9 +3500,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
-              "meanProbability": 0.23231842418670803,
-              "observedFrequency": 1
+              "count": 2,
+              "meanProbability": 0.2551930113663644,
+              "observedFrequency": 0.5
             },
             {
               "lower": 0.3,
@@ -3555,13 +3555,13 @@
             }
           ]
         },
-        "calibrationError": 0.5117877172088613
+        "calibrationError": 0.398281052294202
       },
       "incumbent": {
-        "count": 1,
+        "count": 2,
         "accuracy": 0,
-        "logLoss": 1.5286392017985504,
-        "brierScore": 0.9200687234273505,
+        "logLoss": 1.3635076717224126,
+        "brierScore": 0.8338018445895736,
         "classOrder": [
           "1",
           "X",
@@ -3579,14 +3579,14 @@
             1
           ],
           [
-            0,
+            1,
             0,
             0
           ]
         ],
         "recall": {
           "1": null,
-          "2": null,
+          "2": 0,
           "X": 0
         },
         "calibration": {
@@ -3622,9 +3622,9 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.4387865353807882,
+              "observedFrequency": 0
             },
             {
               "lower": 0.5,
@@ -3687,9 +3687,9 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 1,
-              "meanProbability": 0.3958913311222206,
-              "observedFrequency": 0
+              "count": 2,
+              "meanProbability": 0.34878751854923984,
+              "observedFrequency": 0.5
             },
             {
               "lower": 0.4,
@@ -3752,9 +3752,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
-              "meanProbability": 0.21683052924092752,
-              "observedFrequency": 1
+              "count": 2,
+              "meanProbability": 0.23818014394194015,
+              "observedFrequency": 0.5
             },
             {
               "lower": 0.3,
@@ -3807,13 +3807,13 @@
             }
           ]
         },
-        "calibrationError": 0.5221129805060484
+        "calibrationError": 0.2753548916725467
       },
       "baseline": {
-        "count": 1,
+        "count": 2,
         "accuracy": 0,
-        "logLoss": 1.3470736479666092,
-        "brierScore": 0.83252313030588,
+        "logLoss": 1.346127293743655,
+        "brierScore": 0.8384608721407127,
         "classOrder": [
           "1",
           "X",
@@ -3831,14 +3831,14 @@
             1
           ],
           [
-            0,
+            1,
             0,
             0
           ]
         ],
         "recall": {
           "1": null,
-          "2": null,
+          "2": 0,
           "X": 0
         },
         "calibration": {
@@ -3874,9 +3874,9 @@
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.4795074298052262,
+              "observedFrequency": 0
             },
             {
               "lower": 0.5,
@@ -3932,9 +3932,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.2604925701947738,
+              "observedFrequency": 1
             },
             {
               "lower": 0.3,
@@ -4004,9 +4004,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 1,
+              "count": 2,
               "meanProbability": 0.26,
-              "observedFrequency": 1
+              "observedFrequency": 0.5
             },
             {
               "lower": 0.3,
@@ -4059,16 +4059,16 @@
             }
           ]
         },
-        "calibrationError": 0.49333333333333335
+        "calibrationError": 0.40650247660174205
       }
     },
     "70": {
-      "count": 9,
+      "count": 16,
       "candidate": {
-        "count": 9,
-        "accuracy": 0.6666666666666666,
-        "logLoss": 0.8316384765126649,
-        "brierScore": 0.4587548754560846,
+        "count": 16,
+        "accuracy": 0.6875,
+        "logLoss": 0.8119494391916462,
+        "brierScore": 0.45795905506467666,
         "classOrder": [
           "1",
           "X",
@@ -4076,9 +4076,9 @@
         ],
         "confusionMatrix": [
           [
-            5,
+            7,
             0,
-            0
+            1
           ],
           [
             0,
@@ -4086,14 +4086,14 @@
             1
           ],
           [
-            2,
+            3,
             0,
-            1
+            4
           ]
         ],
         "recall": {
-          "1": 1,
-          "2": 0.3333333333333333,
+          "1": 0.875,
+          "2": 0.5714285714285714,
           "X": 0
         },
         "calibration": {
@@ -4115,23 +4115,23 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 2,
-              "meanProbability": 0.2777362984069597,
+              "count": 3,
+              "meanProbability": 0.2787650808099958,
               "observedFrequency": 0
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 1,
-              "meanProbability": 0.3894670593148617,
-              "observedFrequency": 0
+              "count": 5,
+              "meanProbability": 0.3818047283923659,
+              "observedFrequency": 0.4
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 3,
-              "meanProbability": 0.45605750219348207,
-              "observedFrequency": 0.6666666666666666
+              "count": 4,
+              "meanProbability": 0.4422466633872897,
+              "observedFrequency": 0.5
             },
             {
               "lower": 0.5,
@@ -4157,8 +4157,8 @@
             {
               "lower": 0.8,
               "upper": 0.9,
-              "count": 2,
-              "meanProbability": 0.8257040882541378,
+              "count": 3,
+              "meanProbability": 0.8244919267476997,
               "observedFrequency": 1
             },
             {
@@ -4180,8 +4180,8 @@
             {
               "lower": 0.1,
               "upper": 0.2,
-              "count": 1,
-              "meanProbability": 0.11895300380282128,
+              "count": 2,
+              "meanProbability": 0.11431847669610382,
               "observedFrequency": 0
             },
             {
@@ -4194,16 +4194,16 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 2,
-              "meanProbability": 0.3434643949429633,
-              "observedFrequency": 0.5
+              "count": 5,
+              "meanProbability": 0.3465801604186708,
+              "observedFrequency": 0.4
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 2,
+              "meanProbability": 0.41811915555469004,
+              "observedFrequency": 1
             },
             {
               "lower": 0.5,
@@ -4215,9 +4215,9 @@
             {
               "lower": 0.6,
               "upper": 0.7,
-              "count": 2,
-              "meanProbability": 0.6195971425637234,
-              "observedFrequency": 0.5
+              "count": 3,
+              "meanProbability": 0.6161132328513322,
+              "observedFrequency": 0.6666666666666666
             },
             {
               "lower": 0.7,
@@ -4245,22 +4245,22 @@
             {
               "lower": 0,
               "upper": 0.1,
-              "count": 3,
-              "meanProbability": 0.07752207875623503,
-              "observedFrequency": 0.3333333333333333
+              "count": 4,
+              "meanProbability": 0.07520367073612381,
+              "observedFrequency": 0.25
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "count": 2,
-              "meanProbability": 0.13365806110247969,
+              "count": 3,
+              "meanProbability": 0.12578268772078052,
               "observedFrequency": 0
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 4,
-              "meanProbability": 0.24247418635644788,
+              "count": 9,
+              "meanProbability": 0.2408128547214782,
               "observedFrequency": 0
             },
             {
@@ -4314,13 +4314,13 @@
             }
           ]
         },
-        "calibrationError": 0.19533606822481372
+        "calibrationError": 0.15443054415929272
       },
       "incumbent": {
-        "count": 9,
-        "accuracy": 0.7777777777777778,
-        "logLoss": 0.8086143468114738,
-        "brierScore": 0.44447613093329985,
+        "count": 16,
+        "accuracy": 0.75,
+        "logLoss": 0.7861976217627457,
+        "brierScore": 0.44235811533352887,
         "classOrder": [
           "1",
           "X",
@@ -4328,9 +4328,9 @@
         ],
         "confusionMatrix": [
           [
-            5,
+            7,
             0,
-            0
+            1
           ],
           [
             0,
@@ -4338,14 +4338,14 @@
             1
           ],
           [
-            1,
+            2,
             0,
-            2
+            5
           ]
         ],
         "recall": {
-          "1": 1,
-          "2": 0.6666666666666666,
+          "1": 0.875,
+          "2": 0.7142857142857143,
           "X": 0
         },
         "calibration": {
@@ -4367,23 +4367,23 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 2,
-              "meanProbability": 0.25417867483983747,
+              "count": 3,
+              "meanProbability": 0.2555853947088936,
               "observedFrequency": 0
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 1,
-              "meanProbability": 0.388523749398102,
-              "observedFrequency": 0
+              "count": 5,
+              "meanProbability": 0.38053751931525726,
+              "observedFrequency": 0.4
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 2,
-              "meanProbability": 0.4521465116576465,
-              "observedFrequency": 0.5
+              "count": 3,
+              "meanProbability": 0.4385587006977775,
+              "observedFrequency": 0.3333333333333333
             },
             {
               "lower": 0.5,
@@ -4409,8 +4409,8 @@
             {
               "lower": 0.8,
               "upper": 0.9,
-              "count": 2,
-              "meanProbability": 0.857223617771297,
+              "count": 3,
+              "meanProbability": 0.856053198380009,
               "observedFrequency": 1
             },
             {
@@ -4425,8 +4425,8 @@
             {
               "lower": 0,
               "upper": 0.1,
-              "count": 2,
-              "meanProbability": 0.0807555836016346,
+              "count": 3,
+              "meanProbability": 0.08136675245836616,
               "observedFrequency": 0
             },
             {
@@ -4446,16 +4446,16 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 2,
-              "meanProbability": 0.3547421725755929,
+              "count": 4,
+              "meanProbability": 0.3465968266030628,
               "observedFrequency": 0.5
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 3,
+              "meanProbability": 0.4266530318398997,
+              "observedFrequency": 0.6666666666666666
             },
             {
               "lower": 0.5,
@@ -4467,9 +4467,9 @@
             {
               "lower": 0.6,
               "upper": 0.7,
-              "count": 2,
-              "meanProbability": 0.6499992033994668,
-              "observedFrequency": 0.5
+              "count": 3,
+              "meanProbability": 0.6463010313750126,
+              "observedFrequency": 0.6666666666666666
             },
             {
               "lower": 0.7,
@@ -4497,22 +4497,22 @@
             {
               "lower": 0,
               "upper": 0.1,
-              "count": 4,
-              "meanProbability": 0.07892146019388209,
-              "observedFrequency": 0.25
+              "count": 5,
+              "meanProbability": 0.07587687820125318,
+              "observedFrequency": 0.2
             },
             {
               "lower": 0.1,
               "upper": 0.2,
-              "count": 1,
-              "meanProbability": 0.1508710271332252,
+              "count": 4,
+              "meanProbability": 0.1617309943823486,
               "observedFrequency": 0
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 4,
-              "meanProbability": 0.22630924059935137,
+              "count": 7,
+              "meanProbability": 0.23278164392730546,
               "observedFrequency": 0
             },
             {
@@ -4566,13 +4566,13 @@
             }
           ]
         },
-        "calibrationError": 0.17885175278597115
+        "calibrationError": 0.15012200119231853
       },
       "baseline": {
-        "count": 9,
-        "accuracy": 0.7777777777777778,
-        "logLoss": 0.8483569089576982,
-        "brierScore": 0.47866505254968555,
+        "count": 16,
+        "accuracy": 0.6875,
+        "logLoss": 0.8610185262376159,
+        "brierScore": 0.4938638363948203,
         "classOrder": [
           "1",
           "X",
@@ -4580,9 +4580,9 @@
         ],
         "confusionMatrix": [
           [
-            5,
+            6,
             0,
-            0
+            2
           ],
           [
             0,
@@ -4590,14 +4590,14 @@
             1
           ],
           [
-            1,
+            2,
             0,
-            2
+            5
           ]
         ],
         "recall": {
-          "1": 1,
-          "2": 0.6666666666666666,
+          "1": 0.75,
+          "2": 0.7142857142857143,
           "X": 0
         },
         "calibration": {
@@ -4612,8 +4612,8 @@
             {
               "lower": 0.1,
               "upper": 0.2,
-              "count": 1,
-              "meanProbability": 0.1754651145741119,
+              "count": 3,
+              "meanProbability": 0.14684621520739688,
               "observedFrequency": 0
             },
             {
@@ -4626,16 +4626,16 @@
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 2,
-              "meanProbability": 0.36095293292839614,
-              "observedFrequency": 0
+              "count": 5,
+              "meanProbability": 0.3380781370039842,
+              "observedFrequency": 0.4
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 2,
-              "meanProbability": 0.46518405999746837,
-              "observedFrequency": 1
+              "count": 3,
+              "meanProbability": 0.4706051815553341,
+              "observedFrequency": 0.6666666666666666
             },
             {
               "lower": 0.5,
@@ -4647,8 +4647,8 @@
             {
               "lower": 0.6,
               "upper": 0.7,
-              "count": 1,
-              "meanProbability": 0.6875434023225374,
+              "count": 2,
+              "meanProbability": 0.6482908138623096,
               "observedFrequency": 1
             },
             {
@@ -4684,44 +4684,44 @@
             {
               "lower": 0.1,
               "upper": 0.2,
-              "count": 2,
-              "meanProbability": 0.148989518522692,
-              "observedFrequency": 0.5
+              "count": 3,
+              "meanProbability": 0.1429802705477674,
+              "observedFrequency": 0.3333333333333333
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 2,
-              "meanProbability": 0.2748159400025316,
-              "observedFrequency": 0
+              "count": 3,
+              "meanProbability": 0.2693948184446659,
+              "observedFrequency": 0.3333333333333333
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "count": 2,
-              "meanProbability": 0.3790470670716038,
-              "observedFrequency": 0.5
+              "count": 3,
+              "meanProbability": 0.38241534100089086,
+              "observedFrequency": 0.6666666666666666
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 2,
+              "meanProbability": 0.4311816459887031,
+              "observedFrequency": 0
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "count": 1,
-              "meanProbability": 0.5645348854258881,
+              "count": 2,
+              "meanProbability": 0.5745097892234523,
               "observedFrequency": 1
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "count": 0,
-              "meanProbability": null,
-              "observedFrequency": null
+              "count": 1,
+              "meanProbability": 0.6304417759309047,
+              "observedFrequency": 1
             },
             {
               "lower": 0.7,
@@ -4763,9 +4763,9 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "count": 9,
-              "meanProbability": 0.26,
-              "observedFrequency": 0.1111111111111111
+              "count": 16,
+              "meanProbability": 0.2599999999999999,
+              "observedFrequency": 0.0625
             },
             {
               "lower": 0.3,
@@ -4818,7 +4818,7 @@
             }
           ]
         },
-        "calibrationError": 0.2260436378553276
+        "calibrationError": 0.19697867450877302
       }
     },
     "258": {
@@ -5583,10 +5583,10 @@
   },
   "bySeason": {
     "2026-27 English Premier League": {
-      "count": 2,
-      "accuracy": 0.5,
-      "logLoss": 1.2716322555704993,
-      "brierScore": 0.7071142124182752,
+      "count": 4,
+      "accuracy": 0.25,
+      "logLoss": 1.4644382557546693,
+      "brierScore": 0.8400328985575779,
       "classOrder": [
         "1",
         "X",
@@ -5599,9 +5599,9 @@
           0
         ],
         [
+          1,
           0,
-          0,
-          1
+          2
         ],
         [
           0,
@@ -5640,16 +5640,16 @@
           {
             "lower": 0.3,
             "upper": 0.4,
-            "count": 1,
-            "meanProbability": 0.32226077437960066,
+            "count": 2,
+            "meanProbability": 0.31881565744946716,
             "observedFrequency": 0
           },
           {
             "lower": 0.4,
             "upper": 0.5,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 1,
+            "meanProbability": 0.4035753553683003,
+            "observedFrequency": 0
           },
           {
             "lower": 0.5,
@@ -5712,9 +5712,9 @@
           {
             "lower": 0.3,
             "upper": 0.4,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 1,
+            "meanProbability": 0.3164926920227766,
+            "observedFrequency": 0
           },
           {
             "lower": 0.4,
@@ -5726,8 +5726,8 @@
           {
             "lower": 0.5,
             "upper": 0.6,
-            "count": 1,
-            "meanProbability": 0.5414953418528179,
+            "count": 2,
+            "meanProbability": 0.548131196089181,
             "observedFrequency": 0
           },
           {
@@ -5770,16 +5770,16 @@
           {
             "lower": 0.1,
             "upper": 0.2,
-            "count": 2,
-            "meanProbability": 0.15564430544597452,
-            "observedFrequency": 0.5
+            "count": 3,
+            "meanProbability": 0.14705034001569048,
+            "observedFrequency": 0.6666666666666666
           },
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 1,
+            "meanProbability": 0.27993195260892323,
+            "observedFrequency": 1
           },
           {
             "lower": 0.3,
@@ -5832,13 +5832,13 @@
           }
         ]
       },
-      "calibrationError": 0.37057868750305945
+      "calibrationError": 0.4503236167908555
     },
     "2026-27 French Ligue 1": {
-      "count": 1,
+      "count": 2,
       "accuracy": 0,
-      "logLoss": 1.2196704782028942,
-      "brierScore": 0.7548681538572133,
+      "logLoss": 1.2247824670741851,
+      "brierScore": 0.7577871463859391,
       "classOrder": [
         "1",
         "X",
@@ -5856,7 +5856,7 @@
           0
         ],
         [
-          1,
+          2,
           0,
           0
         ]
@@ -5899,8 +5899,8 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "count": 1,
-            "meanProbability": 0.42312852296028514,
+            "count": 2,
+            "meanProbability": 0.4229379853946278,
             "observedFrequency": 0
           },
           {
@@ -5957,8 +5957,8 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 1,
-            "meanProbability": 0.29532746772966656,
+            "count": 2,
+            "meanProbability": 0.2938254483911712,
             "observedFrequency": 1
           },
           {
@@ -6029,8 +6029,8 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 1,
-            "meanProbability": 0.2815440093100483,
+            "count": 2,
+            "meanProbability": 0.283236566214201,
             "observedFrequency": 0
           },
           {
@@ -6084,13 +6084,13 @@
           }
         ]
       },
-      "calibrationError": 0.4697816881802223
+      "calibrationError": 0.47078303440588587
     },
     "2026-27 German Bundesliga": {
-      "count": 1,
+      "count": 3,
       "accuracy": 0,
-      "logLoss": 1.3812859091646457,
-      "brierScore": 0.84168046158194,
+      "logLoss": 1.3814709443676898,
+      "brierScore": 0.862870668194727,
       "classOrder": [
         "1",
         "X",
@@ -6103,19 +6103,19 @@
           0
         ],
         [
-          1,
+          2,
           0,
           0
         ],
         [
-          0,
+          1,
           0,
           0
         ]
       ],
       "recall": {
         "1": null,
-        "2": null,
+        "2": 0,
         "X": 0
       },
       "calibration": {
@@ -6144,8 +6144,8 @@
           {
             "lower": 0.3,
             "upper": 0.4,
-            "count": 1,
-            "meanProbability": 0.3937684957498506,
+            "count": 2,
+            "meanProbability": 0.39304677597448956,
             "observedFrequency": 0
           },
           {
@@ -6158,9 +6158,9 @@
           {
             "lower": 0.5,
             "upper": 0.6,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 1,
+            "meanProbability": 0.55142226843649,
+            "observedFrequency": 0
           },
           {
             "lower": 0.6,
@@ -6209,15 +6209,15 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 1,
+            "meanProbability": 0.25610515496835273,
+            "observedFrequency": 1
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "count": 1,
-            "meanProbability": 0.3549762504461132,
+            "count": 2,
+            "meanProbability": 0.35814539615863616,
             "observedFrequency": 0
           },
           {
@@ -6274,15 +6274,15 @@
           {
             "lower": 0.1,
             "upper": 0.2,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 1,
+            "meanProbability": 0.19247257659515724,
+            "observedFrequency": 0
           },
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 1,
-            "meanProbability": 0.25125525380403624,
+            "count": 2,
+            "meanProbability": 0.24880782786687433,
             "observedFrequency": 1
           },
           {
@@ -6336,13 +6336,13 @@
           }
         ]
       },
-      "calibrationError": 0.4991631641306425
+      "calibrationError": 0.4991731531773108
     },
     "2026-27 Spanish LALIGA": {
-      "count": 1,
+      "count": 2,
       "accuracy": 0,
-      "logLoss": 1.459646330311599,
-      "brierScore": 0.8840298324566671,
+      "logLoss": 1.3406017174667957,
+      "brierScore": 0.8205833169701864,
       "classOrder": [
         "1",
         "X",
@@ -6360,14 +6360,14 @@
           0
         ],
         [
-          0,
+          1,
           0,
           0
         ]
       ],
       "recall": {
         "1": null,
-        "2": null,
+        "2": 0,
         "X": 0
       },
       "calibration": {
@@ -6403,9 +6403,9 @@
           {
             "lower": 0.4,
             "upper": 0.5,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 1,
+            "meanProbability": 0.4271615810693143,
+            "observedFrequency": 0
           },
           {
             "lower": 0.5,
@@ -6461,9 +6461,9 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 1,
+            "meanProbability": 0.294770820384665,
+            "observedFrequency": 1
           },
           {
             "lower": 0.3,
@@ -6533,9 +6533,9 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 1,
-            "meanProbability": 0.23231842418670803,
-            "observedFrequency": 1
+            "count": 2,
+            "meanProbability": 0.2551930113663644,
+            "observedFrequency": 0.5
           },
           {
             "lower": 0.3,
@@ -6588,13 +6588,13 @@
           }
         ]
       },
-      "calibrationError": 0.5117877172088613
+      "calibrationError": 0.398281052294202
     },
     "2026-27 Turkish Super Lig": {
-      "count": 9,
-      "accuracy": 0.6666666666666666,
-      "logLoss": 0.8316384765126649,
-      "brierScore": 0.4587548754560846,
+      "count": 16,
+      "accuracy": 0.6875,
+      "logLoss": 0.8119494391916462,
+      "brierScore": 0.45795905506467666,
       "classOrder": [
         "1",
         "X",
@@ -6602,9 +6602,9 @@
       ],
       "confusionMatrix": [
         [
-          5,
+          7,
           0,
-          0
+          1
         ],
         [
           0,
@@ -6612,14 +6612,14 @@
           1
         ],
         [
-          2,
+          3,
           0,
-          1
+          4
         ]
       ],
       "recall": {
-        "1": 1,
-        "2": 0.3333333333333333,
+        "1": 0.875,
+        "2": 0.5714285714285714,
         "X": 0
       },
       "calibration": {
@@ -6641,23 +6641,23 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 2,
-            "meanProbability": 0.2777362984069597,
+            "count": 3,
+            "meanProbability": 0.2787650808099958,
             "observedFrequency": 0
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "count": 1,
-            "meanProbability": 0.3894670593148617,
-            "observedFrequency": 0
+            "count": 5,
+            "meanProbability": 0.3818047283923659,
+            "observedFrequency": 0.4
           },
           {
             "lower": 0.4,
             "upper": 0.5,
-            "count": 3,
-            "meanProbability": 0.45605750219348207,
-            "observedFrequency": 0.6666666666666666
+            "count": 4,
+            "meanProbability": 0.4422466633872897,
+            "observedFrequency": 0.5
           },
           {
             "lower": 0.5,
@@ -6683,8 +6683,8 @@
           {
             "lower": 0.8,
             "upper": 0.9,
-            "count": 2,
-            "meanProbability": 0.8257040882541378,
+            "count": 3,
+            "meanProbability": 0.8244919267476997,
             "observedFrequency": 1
           },
           {
@@ -6706,8 +6706,8 @@
           {
             "lower": 0.1,
             "upper": 0.2,
-            "count": 1,
-            "meanProbability": 0.11895300380282128,
+            "count": 2,
+            "meanProbability": 0.11431847669610382,
             "observedFrequency": 0
           },
           {
@@ -6720,16 +6720,16 @@
           {
             "lower": 0.3,
             "upper": 0.4,
-            "count": 2,
-            "meanProbability": 0.3434643949429633,
-            "observedFrequency": 0.5
+            "count": 5,
+            "meanProbability": 0.3465801604186708,
+            "observedFrequency": 0.4
           },
           {
             "lower": 0.4,
             "upper": 0.5,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 2,
+            "meanProbability": 0.41811915555469004,
+            "observedFrequency": 1
           },
           {
             "lower": 0.5,
@@ -6741,9 +6741,9 @@
           {
             "lower": 0.6,
             "upper": 0.7,
-            "count": 2,
-            "meanProbability": 0.6195971425637234,
-            "observedFrequency": 0.5
+            "count": 3,
+            "meanProbability": 0.6161132328513322,
+            "observedFrequency": 0.6666666666666666
           },
           {
             "lower": 0.7,
@@ -6771,22 +6771,22 @@
           {
             "lower": 0,
             "upper": 0.1,
-            "count": 3,
-            "meanProbability": 0.07752207875623503,
-            "observedFrequency": 0.3333333333333333
+            "count": 4,
+            "meanProbability": 0.07520367073612381,
+            "observedFrequency": 0.25
           },
           {
             "lower": 0.1,
             "upper": 0.2,
-            "count": 2,
-            "meanProbability": 0.13365806110247969,
+            "count": 3,
+            "meanProbability": 0.12578268772078052,
             "observedFrequency": 0
           },
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 4,
-            "meanProbability": 0.24247418635644788,
+            "count": 9,
+            "meanProbability": 0.2408128547214782,
             "observedFrequency": 0
           },
           {
@@ -6840,7 +6840,7 @@
           }
         ]
       },
-      "calibrationError": 0.19533606822481372
+      "calibrationError": 0.15443054415929272
     },
     "2026-27 UEFA Nations League": {
       "count": 15,
@@ -7097,10 +7097,10 @@
   },
   "byEstimatedInputs": {
     "false": {
-      "count": 12,
-      "accuracy": 0.5833333333333334,
-      "logLoss": 0.8928349060036583,
-      "brierScore": 0.5032313708311869,
+      "count": 22,
+      "accuracy": 0.5454545454545454,
+      "logLoss": 0.9438566626508821,
+      "brierScore": 0.5429062163733058,
       "classOrder": [
         "1",
         "X",
@@ -7108,24 +7108,24 @@
       ],
       "confusionMatrix": [
         [
-          6,
-          0,
-          0
-        ],
-        [
-          1,
+          8,
           0,
           1
         ],
         [
-          3,
+          2,
           0,
-          1
+          2
+        ],
+        [
+          5,
+          0,
+          4
         ]
       ],
       "recall": {
-        "1": 1,
-        "2": 0.25,
+        "1": 0.8888888888888888,
+        "2": 0.4444444444444444,
         "X": 0
       },
       "calibration": {
@@ -7147,23 +7147,23 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 2,
-            "meanProbability": 0.2777362984069597,
+            "count": 3,
+            "meanProbability": 0.2787650808099958,
             "observedFrequency": 0
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "count": 2,
-            "meanProbability": 0.38850222323129696,
-            "observedFrequency": 0
+            "count": 7,
+            "meanProbability": 0.3731330813755564,
+            "observedFrequency": 0.2857142857142857
           },
           {
             "lower": 0.4,
             "upper": 0.5,
-            "count": 4,
-            "meanProbability": 0.4478252573851828,
-            "observedFrequency": 0.5
+            "count": 7,
+            "meanProbability": 0.4312054256723878,
+            "observedFrequency": 0.2857142857142857
           },
           {
             "lower": 0.5,
@@ -7189,8 +7189,8 @@
           {
             "lower": 0.8,
             "upper": 0.9,
-            "count": 2,
-            "meanProbability": 0.8257040882541378,
+            "count": 3,
+            "meanProbability": 0.8244919267476997,
             "observedFrequency": 1
           },
           {
@@ -7212,44 +7212,44 @@
           {
             "lower": 0.1,
             "upper": 0.2,
-            "count": 1,
-            "meanProbability": 0.11895300380282128,
+            "count": 2,
+            "meanProbability": 0.11431847669610382,
             "observedFrequency": 0
           },
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 5,
-            "meanProbability": 0.2760788842051859,
-            "observedFrequency": 0.4
+            "count": 6,
+            "meanProbability": 0.2787863083464343,
+            "observedFrequency": 0.5
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "count": 3,
-            "meanProbability": 0.35569099285049544,
-            "observedFrequency": 0.3333333333333333
+            "count": 7,
+            "meanProbability": 0.34707681182595573,
+            "observedFrequency": 0.2857142857142857
           },
           {
             "lower": 0.4,
             "upper": 0.5,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 2,
+            "meanProbability": 0.41811915555469004,
+            "observedFrequency": 1
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "count": 0,
-            "meanProbability": null,
-            "observedFrequency": null
+            "count": 1,
+            "meanProbability": 0.5547670503255441,
+            "observedFrequency": 0
           },
           {
             "lower": 0.6,
             "upper": 0.7,
-            "count": 2,
-            "meanProbability": 0.6195971425637234,
-            "observedFrequency": 0.5
+            "count": 3,
+            "meanProbability": 0.6161132328513322,
+            "observedFrequency": 0.6666666666666666
           },
           {
             "lower": 0.7,
@@ -7277,23 +7277,23 @@
           {
             "lower": 0,
             "upper": 0.1,
-            "count": 3,
-            "meanProbability": 0.07752207875623503,
-            "observedFrequency": 0.3333333333333333
+            "count": 4,
+            "meanProbability": 0.07520367073612381,
+            "observedFrequency": 0.25
           },
           {
             "lower": 0.1,
             "upper": 0.2,
-            "count": 3,
-            "meanProbability": 0.14745361644310898,
-            "observedFrequency": 0
+            "count": 5,
+            "meanProbability": 0.13645103988836627,
+            "observedFrequency": 0.2
           },
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 6,
-            "meanProbability": 0.24729319648709128,
-            "observedFrequency": 0.16666666666666666
+            "count": 13,
+            "meanProbability": 0.24969532320902596,
+            "observedFrequency": 0.15384615384615385
           },
           {
             "lower": 0.3,
@@ -7346,13 +7346,13 @@
           }
         ]
       },
-      "calibrationError": 0.15447524707529603
+      "calibrationError": 0.15219341782810794
     },
     "true": {
-      "count": 17,
-      "accuracy": 0.5294117647058824,
-      "logLoss": 1.0301227156416202,
-      "brierScore": 0.6112238022574394,
+      "count": 20,
+      "accuracy": 0.45,
+      "logLoss": 1.074838509723398,
+      "brierScore": 0.644743649143121,
       "classOrder": [
         "1",
         "X",
@@ -7365,19 +7365,19 @@
           0
         ],
         [
-          2,
+          3,
           0,
           1
         ],
         [
-          5,
+          7,
           0,
           2
         ]
       ],
       "recall": {
         "1": 1,
-        "2": 0.2857142857142857,
+        "2": 0.2222222222222222,
         "X": 0
       },
       "calibration": {
@@ -7406,23 +7406,23 @@
           {
             "lower": 0.3,
             "upper": 0.4,
-            "count": 8,
-            "meanProbability": 0.3804984666807503,
-            "observedFrequency": 0.125
+            "count": 9,
+            "meanProbability": 0.3818125321827923,
+            "observedFrequency": 0.1111111111111111
           },
           {
             "lower": 0.4,
             "upper": 0.5,
-            "count": 5,
-            "meanProbability": 0.42392302072878507,
-            "observedFrequency": 0.6
+            "count": 6,
+            "meanProbability": 0.42446278078553995,
+            "observedFrequency": 0.5
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "count": 4,
-            "meanProbability": 0.5329559636210832,
-            "observedFrequency": 0.75
+            "count": 5,
+            "meanProbability": 0.5366492245841645,
+            "observedFrequency": 0.6
           },
           {
             "lower": 0.6,
@@ -7471,16 +7471,16 @@
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 7,
-            "meanProbability": 0.27743415324993015,
-            "observedFrequency": 0.14285714285714285
+            "count": 9,
+            "meanProbability": 0.27699056090028096,
+            "observedFrequency": 0.3333333333333333
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "count": 8,
-            "meanProbability": 0.3490512815887232,
-            "observedFrequency": 0.625
+            "count": 9,
+            "meanProbability": 0.3504138660645494,
+            "observedFrequency": 0.5555555555555556
           },
           {
             "lower": 0.4,
@@ -7536,16 +7536,16 @@
           {
             "lower": 0.1,
             "upper": 0.2,
-            "count": 4,
-            "meanProbability": 0.17456709859499303,
-            "observedFrequency": 0.25
+            "count": 5,
+            "meanProbability": 0.17814819419502587,
+            "observedFrequency": 0.2
           },
           {
             "lower": 0.2,
             "upper": 0.3,
-            "count": 13,
-            "meanProbability": 0.2536024653427346,
-            "observedFrequency": 0.15384615384615385
+            "count": 15,
+            "meanProbability": 0.2547506699954189,
+            "observedFrequency": 0.2
           },
           {
             "lower": 0.3,
@@ -7598,7 +7598,7 @@
           }
         ]
       },
-      "calibrationError": 0.1891903606864267
+      "calibrationError": 0.12663560604764107
     }
   },
   "pairedIntervals": {
@@ -7606,23 +7606,23 @@
       "method": "paired matchweek cluster bootstrap",
       "seed": 20261107,
       "iterations": 1000,
-      "groups": 2,
+      "groups": 3,
       "reference": "incumbent",
       "confidence": 0.95,
-      "lower": 0.004485070014496275,
+      "lower": 0.0014502973413021637,
       "upper": 0.024423312734033257,
-      "mean": 0.014797954179774024
+      "mean": 0.010666536586913685
     },
     "baseline": {
       "method": "paired matchweek cluster bootstrap",
       "seed": 20261107,
       "iterations": 1000,
-      "groups": 2,
+      "groups": 3,
       "reference": "baseline",
       "confidence": 0.95,
-      "lower": 0.020340403137674424,
+      "lower": -0.02695588980981486,
       "upper": 0.03554012778553255,
-      "mean": 0.027678201243536964
+      "mean": 0.010767649250832824
     }
   },
   "independentTestReview": "pending",
@@ -7633,8 +7633,8 @@
   },
   "sampleProgress": {
     "requiredSettled": 500,
-    "settled": 29,
-    "remainingSettled": 471,
+    "settled": 42,
+    "remainingSettled": 458,
     "requiredPerLeague": 100
   },
   "release": {

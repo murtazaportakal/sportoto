@@ -1,15 +1,15 @@
-Corendon Alanyaspor - Tümosan Konyaspor
-Çaykur Rizespor - Kasımpaşa
-Samsunspor - Gençlerbirliği
-Gaziantep FK - Amed Sportif Faaliyetler
-Arca Çorum FK - Kocaelispor
-Eyüpspor - İstanbul Başakşehir
-Fenerbahçe - Erzurumspor FK
-Göztepe - Trabzonspor
-Beşiktaş - Galatasaray
-Freiburg - RB Leipzig
-Borussia Dortmund - Bayer Leverkusen
-Olympique Lyon - Monaco
-Everton - Liverpool
-Arsenal - Manchester City
-Real Sociedad - Sevilla
+Bayern Münih - Hertha BSC Berlin
+Bayer Leverkusen - RB Leipzig
+Eintracht Frankfurt - Borussia Dortmund
+Chelsea - Crystal Palace
+Hull City - Nottingham Forest
+Liverpool - Sunderland
+Manchester City - Leeds United
+Aston Villa - Everton
+AFC Bournemouth - Brighton & Hove Albion
+Brentford - Arsenal
+Newcastle United - Manchester United
+Real Sociedad - Real Madrid
+Barcelona - Atletico Madrid
+Inter - Genoa
+Como - Cremonese

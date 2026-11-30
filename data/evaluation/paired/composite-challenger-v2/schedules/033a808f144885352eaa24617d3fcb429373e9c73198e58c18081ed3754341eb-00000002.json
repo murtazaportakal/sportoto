@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "581248d1-8d23-4e74-523a-08def4816f89",
+  "roundId": 1545,
+  "home": "SAM",
+  "away": "GEN",
+  "kickoff": "2026-11-28T13:00:00.000Z",
+  "kickoffRaw": "2026-11-28T16:00:00",
+  "status": "final",
+  "observedAt": "2026-11-29T13:06:42.140Z",
+  "revision": 2,
+  "stateHash": "1f333a987153add48c5a0711e3043a9153f5cad3451c8621e0919de21d2bb267"
+}
