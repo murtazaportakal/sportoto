@@ -6,8 +6,8 @@
   "away": "KAS",
   "kickoff": "2026-11-27T17:00:00.000Z",
   "kickoffRaw": "2026-11-27T20:00:00",
-  "status": "final",
-  "observedAt": "2026-11-29T13:06:38.239Z",
+  "status": "source-final-awaiting-primary",
+  "observedAt": "2026-11-27T23:27:36.694Z",
   "revision": 2,
-  "stateHash": "38ffb7d5e3b4711946eece23a5397cc2ad85d89237f4b966a99247d79e7737aa"
+  "stateHash": "2cbd0ca458e3b1b2a7fedbf7043a626defc62169be6e05a0a10b9e42f9a4b327"
 }

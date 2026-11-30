@@ -6,8 +6,8 @@
   "away": "KON",
   "kickoff": "2026-11-27T17:00:00.000Z",
   "kickoffRaw": "2026-11-27T20:00:00",
-  "status": "final",
-  "observedAt": "2026-11-29T13:06:38.239Z",
+  "status": "source-final-awaiting-primary",
+  "observedAt": "2026-11-27T23:27:36.694Z",
   "revision": 2,
-  "stateHash": "3986ecce92e26c17890bf42f14153efd6d0d3d5feef21c52a7dbc4412a06237d"
+  "stateHash": "46a5e019f0625c9d20b18e26259c2a7119eb9ebc706d1a839ea4285f4e4f0904"
 }
