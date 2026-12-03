@@ -1,6 +1,13 @@
 const axios=require('axios');
 const {getCode}=require('./team_mapping');
 const supportedLeagues=['tur.1','eng.1','esp.1','ger.1','ita.1','fra.1'];
+const cupCompetitionsByLeague={
+  'eng.1':['eng.fa','eng.league_cup'],
+  'esp.1':['esp.copa_del_rey'],
+  'ger.1':['ger.dfb_pokal'],
+  'ita.1':['ita.coppa_italia'],
+  'fra.1':['fra.coupe_de_france']
+};
 function teamLeague(team) {
   const match=team?.statsSource?.url?.match(/\/soccer\/([^/]+)\/standings/);
   return supportedLeagues.includes(match?.[1])?match[1]:null;
@@ -64,7 +71,37 @@ function clubKickoffResolver() {
       }
       return cache.get(key);
     }));
-    return matchClubKickoffs(fixtures,feeds,teams,new Date().toISOString());
+    let resolved=matchClubKickoffs(fixtures,feeds,teams,new Date().toISOString());
+    const cupRequests=new Map();
+    for(const f of resolved) {
+      if(f.timezoneStatus!=='unmatched-secondary-fixture')continue;
+      const league=fixtureLeague(f,teams),date=f.kickoffRaw?.slice(0,10);
+      for(const cup of cupCompetitionsByLeague[league]||[]) {
+        if(/^\d{4}-\d{2}-\d{2}$/.test(date))cupRequests.set(cup+':'+date,{league:cup,date});
+      }
+    }
+    if(cupRequests.size) {
+      const cupFeeds=(await Promise.all([...cupRequests].map(async([key,{league,date}])=>{
+        if(!cache.has(key)) {
+          const url=`https://site.api.espn.com/apis/site/v2/sports/soccer/${league}/scoreboard?dates=${date.replaceAll('-','')}`;
+          cache.set(key,axios.get(url,{timeout:15000}).then(response=>({league,date,url,data:response.data})).catch(()=>null));
+        }
+        return cache.get(key);
+      }))).filter(Boolean);
+      const now=new Date().toISOString();
+      resolved=resolved.map(f=>{
+        if(f.timezoneStatus!=='unmatched-secondary-fixture')return f;
+        const league=fixtureLeague(f,teams),date=f.kickoffRaw?.slice(0,10);
+        for(const cup of cupCompetitionsByLeague[league]||[]) {
+          const feed=cupFeeds.find(item=>item.league===cup&&item.date===date);
+          if(!feed||!Array.isArray(feed.data?.events)||!feed.data?.leagues?.some(l=>l.slug===cup))continue;
+          const [matched]=matchClubKickoffs([{...f,kickoffSource:{provider:'espn',league:cup}}],[feed],teams,now);
+          if(matched&&matched.timezoneStatus==='independently-matched-utc')return matched;
+        }
+        return f;
+      });
+    }
+    return resolved;
   };
 }
 module.exports={clubKickoffResolver,matchClubKickoffs,fixtureLeague,supportedLeagues};
