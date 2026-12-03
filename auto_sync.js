@@ -93,12 +93,8 @@ async function syncInto(directory) {
     if(fixtures.some(f=>f.kickoffSource?.provider==='uefa'))sources.push({source:'uefa:nations-kickoffs',status:'ok',fetchedAt:new Date().toISOString(),matched:fixtures.filter(f=>f.timezoneStatus==='independently-matched-utc').length});
     for(const league of new Set(fixtures.filter(f=>f.kickoffSource?.provider==='espn').map(f=>f.kickoffSource.league)))sources.push({source:'espn:'+league+':kickoffs',status:'ok',fetchedAt:new Date().toISOString(),matched:fixtures.filter(f=>f.kickoffSource?.league===league&&f.kickoff).length});
 
-    // 7. Pull live odds and update impliedProb in sportoto_data.js
-    console.log("4. Fetching live odds from open API...");
-    sources.push(await updateLiveOdds(dataFile));
-
-    // 8. Auto-backtest & tune model hyperparameters
-    console.log("5. Running model backtest and hyperparameter tuning...");
+    // 7. Auto-backtest & tune model hyperparameters
+    console.log("4. Running model backtest and hyperparameter tuning...");
     await runAutoTune(dataFile, tuneResultFile);
     const {publishLiveData}=require('./publish_live_data');
     const round={id:latestRound.id,name:latestRound.name,closesAt:latestRound.roundCloseDate};
@@ -191,73 +187,6 @@ async function syncInto(directory) {
   } catch (err) {
     console.error("❌ Auto Sync failed:", err.message);
     throw err;
-  }
-}
-
-// ── Live Odds Update ─────────────────────────────────────────────────────────
-// Uses The Odds API (free tier) or falls back silently if unavailable.
-// Set ODDS_API_KEY env variable to enable. Without it, this step is skipped.
-async function updateLiveOdds(dataFile) {
-  const apiKey = process.env.ODDS_API_KEY;
-  if (!apiKey) {
-    console.log("  ℹ️  ODDS_API_KEY not set — skipping live odds update.");
-    return {source:'odds',status:'disabled',reason:'ODDS_API_KEY absent'};
-  }
-
-  try {
-    const httpsAgent = new https.Agent();
-    // Turkish Süper Lig odds
-    const url = `https://api.the-odds-api.com/v4/sports/soccer_turkey_super_league/odds/?apiKey=${apiKey}&regions=eu&markets=h2h&oddsFormat=decimal`;
-    const res = await axios.get(url, { httpsAgent, timeout: 8000 });
-    const events = res.data || [];
-
-    let dataContent = fs.readFileSync(dataFile, 'utf8');
-    let updatedCount = 0;
-
-    for (const ev of events) {
-      const homeCode = getCode(ev.home_team);
-      const awayCode = getCode(ev.away_team);
-      if (!homeCode || !awayCode) continue;
-
-      // Average odds across bookmakers
-      let homeOddsSum = 0, awayOddsSum = 0, drawOddsSum = 0, count = 0;
-      for (const bm of ev.bookmakers || []) {
-        const h2h = (bm.markets || []).find(m => m.key === 'h2h');
-        if (!h2h) continue;
-        const home = h2h.outcomes.find(o => o.name === ev.home_team);
-        const away = h2h.outcomes.find(o => o.name === ev.away_team);
-        const draw = h2h.outcomes.find(o => o.name === 'Draw');
-        if (home && away && draw) {
-          homeOddsSum += home.price; awayOddsSum += away.price; drawOddsSum += draw.price;
-          count++;
-        }
-      }
-
-      if (count === 0) continue;
-
-      // Convert decimal odds to implied probability (normalized to remove overround)
-      const pHome = 1 / (homeOddsSum / count);
-      const pDraw = 1 / (drawOddsSum  / count);
-      const pAway = 1 / (awayOddsSum  / count);
-      const total = pHome + pDraw + pAway;
-      const impliedHome = (pHome / total).toFixed(4);
-
-      // Patch home team implied prob in sportoto_data.js
-      const teamRegex = new RegExp(`("?code"?:\\s*"${homeCode}"[\\s\\S]*?"?impliedProb"?:\\s*)([\\d.]+)`, 'g');
-      dataContent = dataContent.replace(teamRegex, (match, p1) => `${p1}${impliedHome}`);
-      updatedCount++;
-    }
-
-    if (updatedCount > 0) {
-      fs.writeFileSync(dataFile, dataContent);
-      console.log(`  ✅ Updated impliedProb for ${updatedCount} teams from live odds.`);
-    } else {
-      console.log('  ℹ️  No matching teams found in live odds response.');
-    }
-    return {source:'odds',status:'ok',updatedTeams:updatedCount,fetchedAt:new Date().toISOString()};
-  } catch (err) {
-    console.log('Optional live odds fetch failed; existing odds retained.');
-    return {source:'odds',status:'failed',reason:'request-or-payload-failure'};
   }
 }
 

@@ -3,13 +3,12 @@ const axios=require('axios');
 const {syncInto}=require('./auto_sync');
 const {syncTransaction}=require('./sync_transaction');
 const root=fs.mkdtempSync(path.join(os.tmpdir(),'sportoto-sync-'));
-const originalGet=axios.get,originalLog=console.log,originalError=console.error,originalKey=process.env.ODDS_API_KEY;
+const originalGet=axios.get,originalLog=console.log,originalError=console.error;
 (async()=>{
   try {
     for(const file of ['data/sportoto_data.js','data/active_model.json','data/prospective_experiment.json','data/baseline_comparison.json','data/live.json','index.html']) {
       const target=path.join(root,file);fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(file,target);
     }
-    delete process.env.ODDS_API_KEY;
     let fail=false,roundCloseDate='2030-01-01T10:00:00Z';
     axios.get=async url=>{
       if(url.includes('/GameRound?'))return {data:{object:[{id:99,name:'Test round',roundCloseDate}]}};
@@ -72,7 +71,6 @@ const originalGet=axios.get,originalLog=console.log,originalError=console.error,
     assert.deepEqual(files.map(f=>fs.readFileSync(path.join(root,f),'utf8')),before);
   } finally {
     axios.get=originalGet;console.log=originalLog;console.error=originalError;
-    if(originalKey===undefined)delete process.env.ODDS_API_KEY;else process.env.ODDS_API_KEY=originalKey;
     fs.rmSync(root,{recursive:true,force:true});
   }
   console.log('Passed: full mocked sync, staged imports/publication/records/health and provider-timeout preservation.');
