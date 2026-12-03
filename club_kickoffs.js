@@ -8,12 +8,13 @@ const cupCompetitionsByLeague={
   'ita.1':['ita.coppa_italia'],
   'fra.1':['fra.coupe_de_france']
 };
+const allCompetitions=[...supportedLeagues,...Object.values(cupCompetitionsByLeague).flat()];
 function teamLeague(team) {
   const match=team?.statsSource?.url?.match(/\/soccer\/([^/]+)\/standings/);
   return supportedLeagues.includes(match?.[1])?match[1]:null;
 }
 function fixtureLeague(fixture,teams) {
-  if(fixture.kickoffSource?.provider==='espn'&&supportedLeagues.includes(fixture.kickoffSource.league))return fixture.kickoffSource.league;
+  if(fixture.kickoffSource?.provider==='espn'&&allCompetitions.includes(fixture.kickoffSource.league))return fixture.kickoffSource.league;
   const home=teamLeague(teams.find(t=>t.code===fixture.home)),away=teamLeague(teams.find(t=>t.code===fixture.away));
   return home&&home===away?home:null;
 }
@@ -24,7 +25,7 @@ function matchClubKickoffs(fixtures,feeds,teams,fetchedAt) {
     const league=fixtureLeague(f,teams),date=f.kickoffRaw?.slice(0,10);
     if(!league||!/^\d{4}-\d{2}-\d{2}$/.test(date))return {...f,kickoff:null,timezoneStatus:'unsupported-secondary-league-or-date'};
     const feed=feeds.find(item=>item.league===league&&item.date===date);
-    if(!feed||!Array.isArray(feed.data.events)||!feed.data.leagues?.some(l=>l.slug===league))throw new Error('Missing or mismatched club fixture feed');
+    if(!feed||!Array.isArray(feed.data.events)||((feed.data.leagues?.length||feed.data.events.length)&&!feed.data.leagues?.some(l=>l.slug===league)))throw new Error('Missing or mismatched club fixture feed');
     const candidates=[];
     for(const event of feed.data.events)for(const competition of event.competitions||[]) {
       const competitors=competition.competitors||[],home=competitors.filter(c=>c.homeAway==='home'),away=competitors.filter(c=>c.homeAway==='away');

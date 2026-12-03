@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "c2884a7e-5d9d-433d-d4a5-08df4d8298e0",
+  "roundId": 1546,
+  "home": "INT",
+  "away": "GENOA",
+  "kickoff": "2026-12-01T20:00:00.000Z",
+  "kickoffRaw": "2026-12-01T23:00:00",
+  "status": "final",
+  "observedAt": "2026-12-03T17:35:34.933Z",
+  "revision": 3,
+  "stateHash": "83bc054fcdb0bd769a9fb1a69551fab479081275e2fe4cb513a65f130aaf6d33"
+}

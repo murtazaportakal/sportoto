@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "22a6de1c-ba2e-402e-5415-08df4d7fac32",
+  "roundId": 1546,
+  "home": "EIN",
+  "away": "BVB",
+  "kickoff": "2026-12-02T19:45:00.000Z",
+  "kickoffRaw": "2026-12-02T22:45:00",
+  "status": "final",
+  "observedAt": "2026-12-03T17:35:34.730Z",
+  "revision": 3,
+  "stateHash": "b5123f6fd4da22ca63a5fc6b7f3cb3dd612cba8659cdc45d1425f6fd8027968a"
+}

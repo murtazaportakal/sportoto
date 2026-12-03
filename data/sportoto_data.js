@@ -25,7 +25,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 32,
       "goalsFor": 30,
@@ -61,7 +61,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 23,
       "goalsFor": 34,
@@ -97,7 +97,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 26,
       "goalsFor": 28,
@@ -133,7 +133,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 31,
       "goalsFor": 28,
@@ -169,7 +169,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 23,
       "goalsFor": 28,
@@ -253,7 +253,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 23,
       "goalsFor": 21,
@@ -289,7 +289,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 12,
       "goalsFor": 11,
@@ -373,7 +373,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 11,
       "goalsFor": 10,
@@ -481,7 +481,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 8,
       "goalsFor": 10,
@@ -517,7 +517,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 10,
       "goalsFor": 15,
@@ -553,7 +553,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 20,
       "goalsFor": 18,
@@ -637,7 +637,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 18,
       "goalsFor": 23,
@@ -673,7 +673,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
       "season": "2026-27 Spanish LALIGA",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 15,
       "points": 36,
       "goalsFor": 38,
@@ -709,7 +709,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
       "season": "2026-27 Spanish LALIGA",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 15,
       "points": 42,
       "goalsFor": 58,
@@ -745,7 +745,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 26,
       "goalsFor": 26,
@@ -781,7 +781,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 30,
       "goalsFor": 20,
@@ -817,7 +817,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 25,
       "goalsFor": 21,
@@ -853,7 +853,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
       "season": "2026-27 German Bundesliga",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 11,
       "points": 23,
       "goalsFor": 30,
@@ -889,7 +889,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
       "season": "2026-27 Italian Serie A",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 32,
       "goalsFor": 36,
@@ -925,7 +925,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
       "season": "2026-27 Italian Serie A",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 30,
       "goalsFor": 29,
@@ -961,7 +961,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
       "season": "2026-27 Italian Serie A",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 21,
       "goalsFor": 19,
@@ -997,7 +997,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 14,
       "goalsFor": 14,
@@ -1033,7 +1033,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 26,
       "goalsFor": 30,
@@ -1069,7 +1069,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 14,
       "goalsFor": 10,
@@ -1105,7 +1105,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 23,
       "goalsFor": 16,
@@ -1141,7 +1141,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 3,
       "goalsFor": 4,
@@ -1177,7 +1177,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
       "season": "2026-27 Turkish Super Lig",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 16,
       "goalsFor": 23,
@@ -1213,7 +1213,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
       "season": "2026-27 German Bundesliga",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 11,
       "points": 15,
       "goalsFor": 27,
@@ -1249,7 +1249,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
       "season": "2026-27 German Bundesliga",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 11,
       "points": 22,
       "goalsFor": 34,
@@ -1285,7 +1285,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
       "season": "2026-27 German Bundesliga",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 11,
       "points": 16,
       "goalsFor": 18,
@@ -1321,7 +1321,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 8,
       "goalsFor": 15,
@@ -1357,7 +1357,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 12,
       "points": 18,
       "goalsFor": 14,
@@ -1393,7 +1393,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
       "season": "2026-27 Spanish LALIGA",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 14,
       "points": 18,
       "goalsFor": 21,
@@ -1429,7 +1429,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
       "season": "2026-27 Italian Serie A",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 29,
       "goalsFor": 23,
@@ -1465,7 +1465,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
       "season": "2026-27 Italian Serie A",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 33,
       "goalsFor": 40,
@@ -1501,7 +1501,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 17,
       "goalsFor": 14,
@@ -1537,7 +1537,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 19,
       "goalsFor": 24,
@@ -1573,7 +1573,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 21,
       "goalsFor": 25,
@@ -1609,7 +1609,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
       "season": "2026-27 Spanish LALIGA",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 14,
       "points": 27,
       "goalsFor": 21,
@@ -1645,7 +1645,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
       "season": "2026-27 Spanish LALIGA",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 14,
       "points": 22,
       "goalsFor": 22,
@@ -1681,7 +1681,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
       "season": "2026-27 Italian Serie A",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 18,
       "goalsFor": 23,
@@ -1717,7 +1717,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
       "season": "2026-27 Italian Serie A",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 35,
       "goalsFor": 30,
@@ -1753,7 +1753,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
       "season": "2026-27 German Bundesliga",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 11,
       "points": 24,
       "goalsFor": 18,
@@ -1789,7 +1789,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
       "season": "2026-27 French Ligue 1",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 12,
       "points": 20,
       "goalsFor": 17,
@@ -1825,7 +1825,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
       "season": "2026-27 French Ligue 1",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 12,
       "points": 21,
       "goalsFor": 15,
@@ -1861,7 +1861,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
       "season": "2026-27 French Ligue 1",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 12,
       "points": 23,
       "goalsFor": 21,
@@ -1897,7 +1897,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
       "season": "2026-27 French Ligue 1",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 12,
       "points": 20,
       "goalsFor": 17,
@@ -1933,7 +1933,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
       "season": "2026-27 Italian Serie A",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 19,
       "goalsFor": 19,
@@ -1984,7 +1984,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 18,
       "goalsFor": 18,
@@ -2035,7 +2035,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
       "season": "2026-27 Spanish LALIGA",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 15,
       "points": 34,
       "goalsFor": 30,
@@ -2086,7 +2086,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
       "season": "2026-27 Spanish LALIGA",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 14,
       "points": 13,
       "goalsFor": 10,
@@ -2137,7 +2137,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
       "season": "2026-27 German Bundesliga",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 11,
       "points": 19,
       "goalsFor": 24,
@@ -2188,7 +2188,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
       "season": "2026-27 German Bundesliga",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 11,
       "points": 14,
       "goalsFor": 17,
@@ -5155,7 +5155,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 19,
       "goalsFor": 18,
@@ -5206,7 +5206,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
       "season": "2026-27 German Bundesliga",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 11,
       "points": 7,
       "goalsFor": 6,
@@ -5257,7 +5257,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
       "season": "2026-27 French Ligue 1",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 12,
       "points": 17,
       "goalsFor": 23,
@@ -5308,7 +5308,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
       "season": "2026-27 UEFA Champions League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 5,
       "points": 9,
       "goalsFor": 11,
@@ -5359,7 +5359,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
       "season": "2026-27 UEFA Champions League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 5,
       "points": 10,
       "goalsFor": 10,
@@ -5410,7 +5410,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
       "season": "2026-27 UEFA Champions League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 5,
       "points": 6,
       "goalsFor": 10,
@@ -5461,7 +5461,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
       "season": "2026-27 UEFA Champions League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 5,
       "points": 4,
       "goalsFor": 4,
@@ -5512,7 +5512,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
       "season": "2026-27 UEFA Champions League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 5,
       "points": 4,
       "goalsFor": 9,
@@ -5563,7 +5563,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
       "season": "2026-27 UEFA Champions League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 5,
       "points": 4,
       "goalsFor": 4,
@@ -5614,7 +5614,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
       "season": "2026-27 UEFA Champions League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 5,
       "points": 7,
       "goalsFor": 5,
@@ -5665,7 +5665,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
       "season": "2026-27 UEFA Champions League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 5,
       "points": 6,
       "goalsFor": 7,
@@ -5716,7 +5716,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
       "season": "2026-27 UEFA Champions League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 5,
       "points": 3,
       "goalsFor": 4,
@@ -5767,7 +5767,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.europa/standings",
       "season": "2026-27 UEFA Europa League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 5,
       "points": 1,
       "goalsFor": 2,
@@ -5818,7 +5818,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.europa.conf/standings",
       "season": "2026-27 UEFA Conference League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 4,
       "points": 1,
       "goalsFor": 5,
@@ -5869,7 +5869,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
       "season": "2026-27 Spanish LALIGA",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 15,
       "points": 22,
       "goalsFor": 25,
@@ -5920,7 +5920,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
       "season": "2026-27 German Bundesliga",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 11,
       "points": 23,
       "goalsFor": 23,
@@ -5971,7 +5971,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
       "season": "2026-27 German Bundesliga",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 11,
       "points": 22,
       "goalsFor": 26,
@@ -6022,7 +6022,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.2/standings",
       "season": "2026-27 German Bundesliga 2",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 37,
       "goalsFor": 33,
@@ -6073,7 +6073,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.2/standings",
       "season": "2026-27 Italian Serie B",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 14,
       "points": 18,
       "goalsFor": 16,
@@ -6124,7 +6124,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 23,
       "goalsFor": 26,
@@ -6175,7 +6175,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 22,
       "goalsFor": 20,
@@ -6226,7 +6226,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 20,
       "goalsFor": 17,
@@ -6277,7 +6277,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 18,
       "goalsFor": 17,
@@ -6328,7 +6328,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 13,
       "goalsFor": 13,
@@ -6379,7 +6379,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 9,
       "goalsFor": 9,
@@ -6430,7 +6430,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
       "season": "2026-27 English Premier League",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 7,
       "goalsFor": 15,
@@ -6481,7 +6481,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
       "season": "2026-27 Italian Serie A",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 13,
       "points": 16,
       "goalsFor": 13,
@@ -6532,7 +6532,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
       "season": "2026-27 French Ligue 1",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 12,
       "points": 21,
       "goalsFor": 26,
@@ -6583,7 +6583,7 @@ const TEAMS_DATA = [
     "statsSource": {
       "url": "https://site.web.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
       "season": "2026-27 French Ligue 1",
-      "fetchedAt": "2026-12-03T17:27:31.372Z",
+      "fetchedAt": "2026-12-03T17:35:29.263Z",
       "gamesPlayed": 12,
       "points": 20,
       "goalsFor": 21,
@@ -6596,21 +6596,21 @@ const TEAMS_DATA = [
 ];
 
 const FIXTURES_DATA = [
-  {"id":1,"providerId":"d67b06df-aeda-472e-5241-08def4816f89","roundId":1547,"leagueId":70,"home":"GAL","away":"RIZ","homeName":"Galatasaray","awayName":"Çaykur Rizespor","kickoffRaw":"2026-12-04T20:00:00","kickoff":"2026-12-04T17:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888231","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261204","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-04T17:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":2,"providerId":"daff9e37-7eff-4181-5240-08def4816f89","roundId":1547,"leagueId":70,"home":"KON","away":"GAZ","homeName":"Tümosan Konyaspor","awayName":"Gaziantep FK","kickoffRaw":"2026-12-05T13:30:00","kickoff":"2026-12-05T10:30:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888232","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-05T10:30Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":3,"providerId":"68bd582b-0cc7-4feb-523e-08def4816f89","roundId":1547,"leagueId":70,"home":"AME","away":"ALA","homeName":"Amed Sportif Faaliyetler","awayName":"Corendon Alanyaspor","kickoffRaw":"2026-12-05T16:00:00","kickoff":"2026-12-05T13:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888365","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-05T13:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":4,"providerId":"b429109b-e559-4ed9-523d-08def4816f89","roundId":1547,"leagueId":70,"home":"IBFK","away":"FEN","homeName":"İstanbul Başakşehir","awayName":"Fenerbahçe","kickoffRaw":"2026-12-05T19:00:00","kickoff":"2026-12-05T16:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888234","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-05T16:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":5,"providerId":"e9e9255f-7296-41cf-5243-08def4816f89","roundId":1547,"leagueId":70,"home":"ERZ","away":"KOC","homeName":"Erzurumspor FK","awayName":"Kocaelispor","kickoffRaw":"2026-12-06T13:30:00","kickoff":"2026-12-06T10:30:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888229","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-06T10:30Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":6,"providerId":"d2d06645-50bc-41bd-5242-08def4816f89","roundId":1547,"leagueId":70,"home":"BJK","away":"SAM","homeName":"Beşiktaş","awayName":"Samsunspor","kickoffRaw":"2026-12-06T16:00:00","kickoff":"2026-12-06T13:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888230","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-06T13:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":7,"providerId":"5cd6c1b3-f525-44e0-523f-08def4816f89","roundId":1547,"leagueId":70,"home":"GEN","away":"EYU","homeName":"Gençlerbirliği","awayName":"Eyüpspor","kickoffRaw":"2026-12-06T16:00:00","kickoff":"2026-12-06T13:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888233","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-06T13:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":8,"providerId":"7fe935a1-992a-499d-523b-08def4816f89","roundId":1547,"leagueId":70,"home":"TRA","away":"COR","homeName":"Trabzonspor","awayName":"Arca Çorum FK","kickoffRaw":"2026-12-06T19:00:00","kickoff":"2026-12-06T16:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888366","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-06T16:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":9,"providerId":"ba2aa96d-e70f-4e03-523c-08def4816f89","roundId":1547,"leagueId":70,"home":"KAS","away":"GOZ","homeName":"Kasımpaşa","awayName":"Göztepe","kickoffRaw":"2026-12-07T20:00:00","kickoff":"2026-12-07T17:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888235","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261207","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-07T17:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":10,"providerId":"c43c3f4e-4ed6-4145-45f3-08def9453ab4","roundId":1547,"leagueId":6,"home":"EIN","away":"SVW","homeName":"Eintracht Frankfurt","awayName":"Werder Bremen","kickoffRaw":"2026-12-05T20:30:00","kickoff":"2026-12-05T17:30:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"ger.1","matchId":"401884714","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-05T17:30Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":11,"providerId":"52df5747-8635-49cb-4f55-08def9453ab4","roundId":1547,"leagueId":26,"home":"MAR","away":"NIC","homeName":"Marsilya","awayName":"Nice","kickoffRaw":"2026-12-06T22:45:00","kickoff":"2026-12-06T19:45:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"fra.1","matchId":"401876383","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-06T19:45Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":12,"providerId":"4f7f6562-3170-46ac-574f-08def9453ab4","roundId":1547,"leagueId":36,"home":"CHE","away":"LIV","homeName":"Chelsea","awayName":"Liverpool","kickoffRaw":"2026-12-05T15:30:00","kickoff":"2026-12-05T12:30:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"eng.1","matchId":"401879213","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-05T12:30Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":13,"providerId":"fa44a2d7-1275-492c-5750-08def9453ab4","roundId":1547,"leagueId":36,"home":"BRE","away":"MCI","homeName":"Brentford","awayName":"Manchester City","kickoffRaw":"2026-12-05T23:00:00","kickoff":"2026-12-05T20:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"eng.1","matchId":"401879214","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-05T20:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":14,"providerId":"ab9c376c-dc3e-44d0-5755-08def9453ab4","roundId":1547,"leagueId":36,"home":"TOT","away":"ARS","homeName":"Tottenham Hotspur","awayName":"Arsenal","kickoffRaw":"2026-12-06T19:30:00","kickoff":"2026-12-06T16:30:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"eng.1","matchId":"401879209","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-06T16:30Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
-  {"id":15,"providerId":"11dde333-fb82-4f7c-7191-08def489a5a2","roundId":1547,"leagueId":44,"home":"ATM","away":"BET","homeName":"Atletico Madrid","awayName":"Real Betis","kickoffRaw":"2026-12-06T23:00:00","kickoff":"2026-12-06T20:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"esp.1","matchId":"401882784","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:27:32.094Z","rawKickoff":"2026-12-06T20:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}}
+  {"id":1,"providerId":"d67b06df-aeda-472e-5241-08def4816f89","roundId":1547,"leagueId":70,"home":"GAL","away":"RIZ","homeName":"Galatasaray","awayName":"Çaykur Rizespor","kickoffRaw":"2026-12-04T20:00:00","kickoff":"2026-12-04T17:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888231","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261204","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-04T17:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":2,"providerId":"daff9e37-7eff-4181-5240-08def4816f89","roundId":1547,"leagueId":70,"home":"KON","away":"GAZ","homeName":"Tümosan Konyaspor","awayName":"Gaziantep FK","kickoffRaw":"2026-12-05T13:30:00","kickoff":"2026-12-05T10:30:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888232","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-05T10:30Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":3,"providerId":"68bd582b-0cc7-4feb-523e-08def4816f89","roundId":1547,"leagueId":70,"home":"AME","away":"ALA","homeName":"Amed Sportif Faaliyetler","awayName":"Corendon Alanyaspor","kickoffRaw":"2026-12-05T16:00:00","kickoff":"2026-12-05T13:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888365","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-05T13:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":4,"providerId":"b429109b-e559-4ed9-523d-08def4816f89","roundId":1547,"leagueId":70,"home":"IBFK","away":"FEN","homeName":"İstanbul Başakşehir","awayName":"Fenerbahçe","kickoffRaw":"2026-12-05T19:00:00","kickoff":"2026-12-05T16:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888234","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-05T16:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":5,"providerId":"e9e9255f-7296-41cf-5243-08def4816f89","roundId":1547,"leagueId":70,"home":"ERZ","away":"KOC","homeName":"Erzurumspor FK","awayName":"Kocaelispor","kickoffRaw":"2026-12-06T13:30:00","kickoff":"2026-12-06T10:30:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888229","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-06T10:30Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":6,"providerId":"d2d06645-50bc-41bd-5242-08def4816f89","roundId":1547,"leagueId":70,"home":"BJK","away":"SAM","homeName":"Beşiktaş","awayName":"Samsunspor","kickoffRaw":"2026-12-06T16:00:00","kickoff":"2026-12-06T13:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888230","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-06T13:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":7,"providerId":"5cd6c1b3-f525-44e0-523f-08def4816f89","roundId":1547,"leagueId":70,"home":"GEN","away":"EYU","homeName":"Gençlerbirliği","awayName":"Eyüpspor","kickoffRaw":"2026-12-06T16:00:00","kickoff":"2026-12-06T13:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888233","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-06T13:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":8,"providerId":"7fe935a1-992a-499d-523b-08def4816f89","roundId":1547,"leagueId":70,"home":"TRA","away":"COR","homeName":"Trabzonspor","awayName":"Arca Çorum FK","kickoffRaw":"2026-12-06T19:00:00","kickoff":"2026-12-06T16:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888366","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-06T16:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":9,"providerId":"ba2aa96d-e70f-4e03-523c-08def4816f89","roundId":1547,"leagueId":70,"home":"KAS","away":"GOZ","homeName":"Kasımpaşa","awayName":"Göztepe","kickoffRaw":"2026-12-07T20:00:00","kickoff":"2026-12-07T17:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"tur.1","matchId":"401888235","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261207","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-07T17:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":10,"providerId":"c43c3f4e-4ed6-4145-45f3-08def9453ab4","roundId":1547,"leagueId":6,"home":"EIN","away":"SVW","homeName":"Eintracht Frankfurt","awayName":"Werder Bremen","kickoffRaw":"2026-12-05T20:30:00","kickoff":"2026-12-05T17:30:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"ger.1","matchId":"401884714","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-05T17:30Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":11,"providerId":"52df5747-8635-49cb-4f55-08def9453ab4","roundId":1547,"leagueId":26,"home":"MAR","away":"NIC","homeName":"Marsilya","awayName":"Nice","kickoffRaw":"2026-12-06T22:45:00","kickoff":"2026-12-06T19:45:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"fra.1","matchId":"401876383","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-06T19:45Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":12,"providerId":"4f7f6562-3170-46ac-574f-08def9453ab4","roundId":1547,"leagueId":36,"home":"CHE","away":"LIV","homeName":"Chelsea","awayName":"Liverpool","kickoffRaw":"2026-12-05T15:30:00","kickoff":"2026-12-05T12:30:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"eng.1","matchId":"401879213","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-05T12:30Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":13,"providerId":"fa44a2d7-1275-492c-5750-08def9453ab4","roundId":1547,"leagueId":36,"home":"BRE","away":"MCI","homeName":"Brentford","awayName":"Manchester City","kickoffRaw":"2026-12-05T23:00:00","kickoff":"2026-12-05T20:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"eng.1","matchId":"401879214","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261205","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-05T20:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":14,"providerId":"ab9c376c-dc3e-44d0-5755-08def9453ab4","roundId":1547,"leagueId":36,"home":"TOT","away":"ARS","homeName":"Tottenham Hotspur","awayName":"Arsenal","kickoffRaw":"2026-12-06T19:30:00","kickoff":"2026-12-06T16:30:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"eng.1","matchId":"401879209","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-06T16:30Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}},
+  {"id":15,"providerId":"11dde333-fb82-4f7c-7191-08def489a5a2","roundId":1547,"leagueId":44,"home":"ATM","away":"BET","homeName":"Atletico Madrid","awayName":"Real Betis","kickoffRaw":"2026-12-06T23:00:00","kickoff":"2026-12-06T20:00:00.000Z","timezoneStatus":"independently-matched-utc","providerStatusRaw":null,"providerUpdatedAtRaw":null,"status":"unconfirmed","result":null,"kickoffSource":{"provider":"espn","league":"esp.1","matchId":"401882784","url":"https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206","fetchedAt":"2026-12-03T17:35:29.761Z","rawKickoff":"2026-12-06T20:00Z","status":"STATUS_SCHEDULED","matchingPolicy":"unique club identities and available provider IDs, home/away, league and same calendar date"}}
 ];
 
 if (typeof module !== 'undefined' && module.exports) { module.exports = { TEAMS_DATA, FIXTURES_DATA }; }
