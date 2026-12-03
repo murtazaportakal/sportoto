@@ -1,5 +1,5 @@
 {
-  "totalMatches": 699,
+  "totalMatches": 704,
   "homeWins": 304,
   "draws": 172,
   "awayWins": 204,
@@ -7714,6 +7714,66 @@
       "awayCode": "NAT_ISL",
       "homeGoals": 0,
       "awayGoals": 5,
+      "actualOutcome": "2",
+      "source": "sportoto-settled"
+    },
+    {
+      "date": "2026-12-01",
+      "round": "Round 1546",
+      "homeTeam": "Bayern Münih",
+      "awayTeam": "Hertha BSC Berlin",
+      "homeCode": "BAY",
+      "awayCode": "BSC",
+      "homeGoals": 6,
+      "awayGoals": 1,
+      "actualOutcome": "1",
+      "source": "sportoto-settled"
+    },
+    {
+      "date": "2026-12-02",
+      "round": "Round 1546",
+      "homeTeam": "Bayer Leverkusen",
+      "awayTeam": "RB Leipzig",
+      "homeCode": "B04",
+      "awayCode": "RBL",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "actualOutcome": "X",
+      "source": "sportoto-settled"
+    },
+    {
+      "date": "2026-12-02",
+      "round": "Round 1546",
+      "homeTeam": "Eintracht Frankfurt",
+      "awayTeam": "Borussia Dortmund",
+      "homeCode": "EIN",
+      "awayCode": "BVB",
+      "homeGoals": 5,
+      "awayGoals": 2,
+      "actualOutcome": "1",
+      "source": "sportoto-settled"
+    },
+    {
+      "date": "2026-12-01",
+      "round": "Round 1546",
+      "homeTeam": "Inter",
+      "awayTeam": "Genoa",
+      "homeCode": "INT",
+      "awayCode": "GENOA",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "actualOutcome": "1",
+      "source": "sportoto-settled"
+    },
+    {
+      "date": "2026-12-02",
+      "round": "Round 1546",
+      "homeTeam": "Como",
+      "awayTeam": "Cremonese",
+      "homeCode": "COM",
+      "awayCode": "CRE",
+      "homeGoals": 0,
+      "awayGoals": 2,
       "actualOutcome": "2",
       "source": "sportoto-settled"
     }
