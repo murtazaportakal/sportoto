@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "evaluationType": "prospective-paired-live-models",
+  "experimentId": "composite-challenger-v2",
+  "provider": "sportoto",
+  "providerId": "68bd582b-0cc7-4feb-523e-08def4816f89",
+  "roundId": 1547,
+  "fixture": {
+    "id": 3,
+    "providerId": "68bd582b-0cc7-4feb-523e-08def4816f89",
+    "roundId": 1547,
+    "leagueId": 70,
+    "home": "AME",
+    "away": "ALA",
+    "homeName": "Amed Sportif Faaliyetler",
+    "awayName": "Corendon Alanyaspor",
+    "kickoffRaw": "2026-12-05T16:00:00",
+    "kickoff": "2026-12-05T13:00:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "tur.1",
+      "matchId": "401888365",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261205",
+      "fetchedAt": "2026-12-02T13:11:43.168Z",
+      "rawKickoff": "2026-12-05T13:00Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-12-02T13:11:43.253Z",
+  "protocolHash": "3741b5d8ffb254c43f2ce5c22e5ed3f708606b1beb796152ed6e9eb660bdd0ec",
+  "codeHash": "6551b031f4ebc1b66445f1fb6881af2dc37f2e5d359529a98e639c803c8a0a30",
+  "inputHash": "865de551838e0dd9b257d11f57d8347a6bda7c3b78a5926efba0982a339843fc",
+  "predictions": {
+    "incumbent": {
+      "win": 0.585390565087659,
+      "draw": 0.17844822146017758,
+      "loss": 0.23616121345216348,
+      "differential": 0.1287117485380117
+    },
+    "candidate": {
+      "win": 0.5934511451760002,
+      "draw": 0.17844822146017758,
+      "loss": 0.22810063336382227,
+      "differential": 0.1287117485380117
+    },
+    "baseline": {
+      "win": 0.6497866547175208,
+      "draw": 0.26,
+      "loss": 0.09021334528247914
+    },
+    "uniform": {
+      "win": 0.3333333333333333,
+      "draw": 0.3333333333333333,
+      "loss": 0.3333333333333333
+    }
+  },
+  "policy": "first-eligible-paired-observation-after-protocol-registration"
+}

@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "c5c668f1-f4cf-4a79-574d-08def9453ab4",
+  "roundId": 1546,
+  "home": "NEW",
+  "away": "MUN",
+  "kickoff": "2026-12-02T20:15:00.000Z",
+  "kickoffRaw": "2026-12-02T23:15:00",
+  "status": "final",
+  "observedAt": "2026-12-03T17:22:16.804Z",
+  "revision": 2,
+  "stateHash": "0025f05a71f3587b3aa9258c9be20bf054e4b134cbfb6e6b4d1376e2d213deda"
+}

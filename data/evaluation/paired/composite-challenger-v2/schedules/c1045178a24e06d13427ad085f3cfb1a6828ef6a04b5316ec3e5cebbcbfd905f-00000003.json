@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "fe90ba90-8579-432b-d4a6-08df4d8298e0",
+  "roundId": 1546,
+  "home": "COM",
+  "away": "CRE",
+  "kickoff": null,
+  "kickoffRaw": "2026-12-02T23:00:00",
+  "status": "final",
+  "observedAt": "2026-12-03T17:22:16.804Z",
+  "revision": 3,
+  "stateHash": "7bf06c3abe8f467bff3ac7e50000cc1e726d3bb2fee9d9e3ab004d1719abd54a"
+}

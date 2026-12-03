@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "83403fea-1686-40af-574b-08def9453ab4",
+  "roundId": 1546,
+  "home": "LIV",
+  "away": "SUN",
+  "kickoff": "2026-12-02T19:30:00.000Z",
+  "kickoffRaw": "2026-12-02T22:30:00",
+  "status": "final",
+  "observedAt": "2026-12-03T17:22:11.924Z",
+  "revision": 3,
+  "stateHash": "5d8388275673f69d9fd5f3472833f1299682f77828f4a7f8e1f944475a496b95"
+}

@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "0f03db49-cff3-475b-5747-08def9453ab4",
+  "roundId": 1546,
+  "home": "MCI",
+  "away": "LEE",
+  "kickoff": "2026-12-02T19:30:00.000Z",
+  "kickoffRaw": "2026-12-02T22:30:00",
+  "status": "final",
+  "observedAt": "2026-12-03T17:22:11.924Z",
+  "revision": 3,
+  "stateHash": "29d2d979ee18ea9db23823f93020b171d58b7ad651401657137c2200c1e9f059"
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "featureSchemaVersion": "team-composite-v1",
+  "pipelineVersion": "live-composite-v1",
+  "provider": "sportoto",
+  "providerId": "ab9c376c-dc3e-44d0-5755-08def9453ab4",
+  "roundId": 1547,
+  "fixture": {
+    "id": 14,
+    "providerId": "ab9c376c-dc3e-44d0-5755-08def9453ab4",
+    "roundId": 1547,
+    "leagueId": 36,
+    "home": "TOT",
+    "away": "ARS",
+    "homeName": "Tottenham Hotspur",
+    "awayName": "Arsenal",
+    "kickoffRaw": "2026-12-06T19:30:00",
+    "kickoff": "2026-12-06T16:30:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "eng.1",
+      "matchId": "401879209",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
+      "fetchedAt": "2026-12-02T13:11:43.168Z",
+      "rawKickoff": "2026-12-06T16:30Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-12-02T13:11:50.736Z",
+  "inputHash": "865de551838e0dd9b257d11f57d8347a6bda7c3b78a5926efba0982a339843fc",
+  "codeHash": "25758b201698c4d94a2d7ba84e2137d9c0c915f968425ef0d3c5ed245692c607",
+  "model": {
+    "version": "composite-v2",
+    "validationStatus": "unvalidated",
+    "contextPolicy": "disabled-pending-temporal-validation",
+    "params": {
+      "sigmoidScale": 5.5,
+      "drawBase": 0.28,
+      "drawGapThreshold": 4,
+      "homeAdvantageBoost": 0.05
+    }
+  },
+  "probabilities": {
+    "win": 0.30637149924917456,
+    "draw": 0.1786139314355381,
+    "loss": 0.5150145693152874,
+    "differential": -0.12844655263157898
+  },
+  "pick": "2",
+  "policy": "first-eligible-observation-before-explicit-kickoff"
+}

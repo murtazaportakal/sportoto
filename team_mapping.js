@@ -26,6 +26,8 @@ const teamMap = {
   'bayer leverkusen': 'B04', 'leverkusen': 'B04',
   'monaco': 'ASM', 'as monaco': 'ASM',
   'lille': 'LIL',
+  'marsilya': 'MAR', 'marseille': 'MAR', 'olympique marseille': 'MAR',
+  'nice': 'NIC', 'ogc nice': 'NIC',
   'paris': 'PSG', 'psg': 'PSG',
   'lyon': 'LYO', 'olympique lyon': 'LYO',
   'napoli': 'NAP', 'stuttgart': 'VFB', 'werder bremen': 'SVW', 'aston villa': 'AVL', 'valencia': 'VAL', 'atletico madrid': 'ATM',

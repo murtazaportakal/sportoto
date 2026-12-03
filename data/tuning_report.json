@@ -1,17 +1,17 @@
 {
   "validationStatus": "unvalidated-diagnostic-only",
-  "timestamp": "2026-11-30T17:32:47.042Z",
+  "timestamp": "2026-12-03T17:24:17.213Z",
   "evaluatedMatches": 664,
   "gridIterations": 48,
   "baseline": {
-    "accuracy": 47.44,
-    "brierScore": 0.6374,
-    "logLoss": 1.0719
+    "accuracy": 46.54,
+    "brierScore": 0.6385,
+    "logLoss": 1.074
   },
   "optimized": {
     "accuracy": 49.4,
-    "brierScore": 0.6267,
-    "logLoss": 1.0549
+    "brierScore": 0.6275,
+    "logLoss": 1.0567
   },
   "bestParams": {
     "sigmoidScale": 3.5,
@@ -19,5 +19,5 @@
     "drawGapThreshold": 6,
     "homeAdvantageBoost": 0.07
   },
-  "improvementPct": 1.96
+  "improvementPct": 2.86
 }

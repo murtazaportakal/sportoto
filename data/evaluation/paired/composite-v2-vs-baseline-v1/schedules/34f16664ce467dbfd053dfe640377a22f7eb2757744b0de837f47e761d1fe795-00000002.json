@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "efa571f9-6bb4-4b66-5414-08df4d7fac32",
+  "roundId": 1546,
+  "home": "B04",
+  "away": "RBL",
+  "kickoff": null,
+  "kickoffRaw": "2026-12-02T20:00:00",
+  "status": "final",
+  "observedAt": "2026-12-03T17:22:17.036Z",
+  "revision": 2,
+  "stateHash": "4751c51d8771d382ae23b9ce6c6fbd4f5cce24c4534d6314698e376023ab8bb9"
+}

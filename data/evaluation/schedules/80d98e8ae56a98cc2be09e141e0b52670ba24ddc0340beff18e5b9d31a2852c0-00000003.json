@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "3df783d4-6199-4624-5749-08def9453ab4",
+  "roundId": 1546,
+  "home": "CHE",
+  "away": "CRY",
+  "kickoff": "2026-12-02T19:30:00.000Z",
+  "kickoffRaw": "2026-12-02T22:30:00",
+  "status": "final",
+  "observedAt": "2026-12-03T17:22:11.924Z",
+  "revision": 3,
+  "stateHash": "993741258510eedf08add7de8b639d54b0c861929786f704ec7da351ad4f5f17"
+}

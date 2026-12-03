@@ -1,0 +1,15 @@
+{
+  "provider": "sportoto",
+  "providerId": "c5c668f1-f4cf-4a79-574d-08def9453ab4",
+  "roundId": 1546,
+  "kickoff": "2026-12-02T20:15:00.000Z",
+  "kickoffRaw": "2026-12-02T23:15:00",
+  "result": {
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "outcome": "1"
+  },
+  "observedAt": "2026-12-03T17:22:16.804Z",
+  "revision": 1,
+  "stateHash": "5c141bfa6ba2244de491acdc87897445449e40b925ae079d3711e0bfe1884cac"
+}

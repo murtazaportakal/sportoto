@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "aff1208a-5ecb-47f7-5748-08def9453ab4",
+  "roundId": 1546,
+  "home": "AVL",
+  "away": "EVE",
+  "kickoff": "2026-12-02T20:15:00.000Z",
+  "kickoffRaw": "2026-12-02T23:15:00",
+  "status": "final",
+  "observedAt": "2026-12-03T17:22:16.804Z",
+  "revision": 2,
+  "stateHash": "3e3aac88ae05a193e25430f1fc9ed29bc845496f3f23ce435c7ba5d3090ccdc5"
+}

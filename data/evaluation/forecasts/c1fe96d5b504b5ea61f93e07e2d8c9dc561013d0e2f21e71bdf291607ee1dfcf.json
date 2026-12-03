@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "featureSchemaVersion": "team-composite-v1",
+  "pipelineVersion": "live-composite-v1",
+  "provider": "sportoto",
+  "providerId": "52df5747-8635-49cb-4f55-08def9453ab4",
+  "roundId": 1547,
+  "fixture": {
+    "id": 11,
+    "providerId": "52df5747-8635-49cb-4f55-08def9453ab4",
+    "roundId": 1547,
+    "leagueId": 26,
+    "home": "MAR",
+    "away": "NIC",
+    "homeName": "Marsilya",
+    "awayName": "Nice",
+    "kickoffRaw": "2026-12-06T22:45:00",
+    "kickoff": "2026-12-06T19:45:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "fra.1",
+      "matchId": "401876383",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206",
+      "fetchedAt": "2026-12-03T17:24:17.108Z",
+      "rawKickoff": "2026-12-06T19:45Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-12-03T17:24:22.921Z",
+  "inputHash": "05a22151bd769ab6cfac3fcaf549d9d005e8f803dadd2c256ce67b771b144621",
+  "codeHash": "25758b201698c4d94a2d7ba84e2137d9c0c915f968425ef0d3c5ed245692c607",
+  "model": {
+    "version": "composite-v2",
+    "validationStatus": "unvalidated",
+    "contextPolicy": "disabled-pending-temporal-validation",
+    "params": {
+      "sigmoidScale": 5.5,
+      "drawBase": 0.28,
+      "drawGapThreshold": 4,
+      "homeAdvantageBoost": 0.05
+    }
+  },
+  "probabilities": {
+    "win": 0.4324711498506215,
+    "draw": 0.2579091979008888,
+    "loss": 0.30961965224848975,
+    "differential": 0.023480578947368456
+  },
+  "pick": "1",
+  "policy": "first-eligible-observation-before-explicit-kickoff"
+}

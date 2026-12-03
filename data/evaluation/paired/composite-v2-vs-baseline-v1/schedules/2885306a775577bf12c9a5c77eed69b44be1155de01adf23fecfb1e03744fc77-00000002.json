@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "039e679a-1c0a-4a27-5411-08df4d7fac32",
+  "roundId": 1546,
+  "home": "BAY",
+  "away": "BSC",
+  "kickoff": null,
+  "kickoffRaw": "2026-12-01T22:45:00",
+  "status": "final",
+  "observedAt": "2026-12-02T13:11:49.838Z",
+  "revision": 2,
+  "stateHash": "09160206670d9c03d962efc42d01e444540e247a410446b823ac074253cbdf89"
+}

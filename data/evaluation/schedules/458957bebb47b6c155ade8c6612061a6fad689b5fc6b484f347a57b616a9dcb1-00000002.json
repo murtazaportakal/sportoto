@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "7db107b7-138d-4e5d-71e7-08def489a5a2",
+  "roundId": 1546,
+  "home": "RSO",
+  "away": "RMA",
+  "kickoff": "2026-12-02T18:00:00.000Z",
+  "kickoffRaw": "2026-12-02T21:00:00",
+  "status": "final",
+  "observedAt": "2026-12-03T17:22:11.924Z",
+  "revision": 2,
+  "stateHash": "2deab9192c696f7f837000ac63fa20e5a5b63acb0267c6c31b70241111d383c2"
+}

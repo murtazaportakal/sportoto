@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "evaluationType": "prospective-paired-live-models",
+  "experimentId": "composite-v2-vs-baseline-v1",
+  "provider": "sportoto",
+  "providerId": "ab9c376c-dc3e-44d0-5755-08def9453ab4",
+  "roundId": 1547,
+  "fixture": {
+    "id": 14,
+    "providerId": "ab9c376c-dc3e-44d0-5755-08def9453ab4",
+    "roundId": 1547,
+    "leagueId": 36,
+    "home": "TOT",
+    "away": "ARS",
+    "homeName": "Tottenham Hotspur",
+    "awayName": "Arsenal",
+    "kickoffRaw": "2026-12-06T19:30:00",
+    "kickoff": "2026-12-06T16:30:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "eng.1",
+      "matchId": "401879209",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
+      "fetchedAt": "2026-12-02T13:11:43.168Z",
+      "rawKickoff": "2026-12-06T16:30Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-12-02T13:11:43.253Z",
+  "protocolHash": "5b600df407e4980fbe26a4568b942781fdca76586ed7c41c028ee60d04b375c1",
+  "codeHash": "39f0d4d16aef3bdfcf59044e63999ab7fc765a2f4740efa22dfb4bb3b7089999",
+  "inputHash": "865de551838e0dd9b257d11f57d8347a6bda7c3b78a5926efba0982a339843fc",
+  "predictions": {
+    "incumbent": {
+      "win": 0.30637149924917456,
+      "draw": 0.1786139314355381,
+      "loss": 0.5150145693152874,
+      "differential": -0.12844655263157898
+    },
+    "candidate": {
+      "win": 0.3584852499079281,
+      "draw": 0.18101648135893364,
+      "loss": 0.4604982687331382,
+      "differential": -0.12462900537634414
+    },
+    "baseline": {
+      "win": 0.25952173913788695,
+      "draw": 0.26,
+      "loss": 0.48047826086211304
+    },
+    "uniform": {
+      "win": 0.3333333333333333,
+      "draw": 0.3333333333333333,
+      "loss": 0.3333333333333333
+    }
+  },
+  "policy": "first-eligible-paired-observation-after-protocol-registration"
+}

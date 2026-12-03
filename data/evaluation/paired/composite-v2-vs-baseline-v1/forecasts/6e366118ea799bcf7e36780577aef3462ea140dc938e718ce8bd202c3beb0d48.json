@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "evaluationType": "prospective-paired-live-models",
+  "experimentId": "composite-v2-vs-baseline-v1",
+  "provider": "sportoto",
+  "providerId": "d67b06df-aeda-472e-5241-08def4816f89",
+  "roundId": 1547,
+  "fixture": {
+    "id": 1,
+    "providerId": "d67b06df-aeda-472e-5241-08def4816f89",
+    "roundId": 1547,
+    "leagueId": 70,
+    "home": "GAL",
+    "away": "RIZ",
+    "homeName": "Galatasaray",
+    "awayName": "Çaykur Rizespor",
+    "kickoffRaw": "2026-12-04T20:00:00",
+    "kickoff": "2026-12-04T17:00:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "tur.1",
+      "matchId": "401888231",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261204",
+      "fetchedAt": "2026-12-02T13:11:43.168Z",
+      "rawKickoff": "2026-12-04T17:00Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-12-02T13:11:43.253Z",
+  "protocolHash": "5b600df407e4980fbe26a4568b942781fdca76586ed7c41c028ee60d04b375c1",
+  "codeHash": "39f0d4d16aef3bdfcf59044e63999ab7fc765a2f4740efa22dfb4bb3b7089999",
+  "inputHash": "865de551838e0dd9b257d11f57d8347a6bda7c3b78a5926efba0982a339843fc",
+  "predictions": {
+    "incumbent": {
+      "win": 0.8009993509124843,
+      "draw": 0.09823134433414207,
+      "loss": 0.1007693047533737,
+      "differential": 0.29927549999999997
+    },
+    "candidate": {
+      "win": 0.8176054776738539,
+      "draw": 0.07582750677432602,
+      "loss": 0.10656701555182006,
+      "differential": 0.3732367114695341
+    },
+    "baseline": {
+      "win": 0.6102745319501647,
+      "draw": 0.26,
+      "loss": 0.12972546804983537
+    },
+    "uniform": {
+      "win": 0.3333333333333333,
+      "draw": 0.3333333333333333,
+      "loss": 0.3333333333333333
+    }
+  },
+  "policy": "first-eligible-paired-observation-after-protocol-registration"
+}

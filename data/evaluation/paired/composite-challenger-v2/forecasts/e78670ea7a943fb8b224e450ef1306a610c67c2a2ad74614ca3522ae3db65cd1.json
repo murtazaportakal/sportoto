@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "evaluationType": "prospective-paired-live-models",
+  "experimentId": "composite-challenger-v2",
+  "provider": "sportoto",
+  "providerId": "c43c3f4e-4ed6-4145-45f3-08def9453ab4",
+  "roundId": 1547,
+  "fixture": {
+    "id": 10,
+    "providerId": "c43c3f4e-4ed6-4145-45f3-08def9453ab4",
+    "roundId": 1547,
+    "leagueId": 6,
+    "home": "EIN",
+    "away": "SVW",
+    "homeName": "Eintracht Frankfurt",
+    "awayName": "Werder Bremen",
+    "kickoffRaw": "2026-12-05T20:30:00",
+    "kickoff": "2026-12-05T17:30:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "ger.1",
+      "matchId": "401884714",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205",
+      "fetchedAt": "2026-12-02T13:11:43.168Z",
+      "rawKickoff": "2026-12-05T17:30Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-12-02T13:11:43.253Z",
+  "protocolHash": "3741b5d8ffb254c43f2ce5c22e5ed3f708606b1beb796152ed6e9eb660bdd0ec",
+  "codeHash": "6551b031f4ebc1b66445f1fb6881af2dc37f2e5d359529a98e639c803c8a0a30",
+  "inputHash": "865de551838e0dd9b257d11f57d8347a6bda7c3b78a5926efba0982a339843fc",
+  "predictions": {
+    "incumbent": {
+      "win": 0.3584034762444257,
+      "draw": 0.221535381738183,
+      "loss": 0.4200611420173914,
+      "differential": -0.06691636842105261
+    },
+    "candidate": {
+      "win": 0.34812728191077363,
+      "draw": 0.221535381738183,
+      "loss": 0.4303373363510434,
+      "differential": -0.06691636842105261
+    },
+    "baseline": {
+      "win": 0.3423629852967953,
+      "draw": 0.26,
+      "loss": 0.3976370147032047
+    },
+    "uniform": {
+      "win": 0.3333333333333333,
+      "draw": 0.3333333333333333,
+      "loss": 0.3333333333333333
+    }
+  },
+  "policy": "first-eligible-paired-observation-after-protocol-registration"
+}

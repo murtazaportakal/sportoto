@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "featureSchemaVersion": "team-composite-v1",
+  "pipelineVersion": "live-composite-v1",
+  "provider": "sportoto",
+  "providerId": "68bd582b-0cc7-4feb-523e-08def4816f89",
+  "roundId": 1547,
+  "fixture": {
+    "id": 3,
+    "providerId": "68bd582b-0cc7-4feb-523e-08def4816f89",
+    "roundId": 1547,
+    "leagueId": 70,
+    "home": "AME",
+    "away": "ALA",
+    "homeName": "Amed Sportif Faaliyetler",
+    "awayName": "Corendon Alanyaspor",
+    "kickoffRaw": "2026-12-05T16:00:00",
+    "kickoff": "2026-12-05T13:00:00.000Z",
+    "timezoneStatus": "independently-matched-utc",
+    "providerStatusRaw": null,
+    "providerUpdatedAtRaw": null,
+    "status": "unconfirmed",
+    "result": null,
+    "kickoffSource": {
+      "provider": "espn",
+      "league": "tur.1",
+      "matchId": "401888365",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261205",
+      "fetchedAt": "2026-12-02T13:11:43.168Z",
+      "rawKickoff": "2026-12-05T13:00Z",
+      "status": "STATUS_SCHEDULED",
+      "matchingPolicy": "unique club identities and available provider IDs, home/away, league and same calendar date"
+    }
+  },
+  "capturedAt": "2026-12-02T13:11:50.736Z",
+  "inputHash": "865de551838e0dd9b257d11f57d8347a6bda7c3b78a5926efba0982a339843fc",
+  "codeHash": "25758b201698c4d94a2d7ba84e2137d9c0c915f968425ef0d3c5ed245692c607",
+  "model": {
+    "version": "composite-v2",
+    "validationStatus": "unvalidated",
+    "contextPolicy": "disabled-pending-temporal-validation",
+    "params": {
+      "sigmoidScale": 5.5,
+      "drawBase": 0.28,
+      "drawGapThreshold": 4,
+      "homeAdvantageBoost": 0.05
+    }
+  },
+  "probabilities": {
+    "win": 0.585390565087659,
+    "draw": 0.17844822146017758,
+    "loss": 0.23616121345216348,
+    "differential": 0.1287117485380117
+  },
+  "pick": "1",
+  "policy": "first-eligible-observation-before-explicit-kickoff"
+}
