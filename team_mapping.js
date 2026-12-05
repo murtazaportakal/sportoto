@@ -43,7 +43,9 @@ const teamMap = {
   'shakhtar': 'SHK', 'shakhtar donetsk': 'SHK',
   'sporting': 'SCP', 'sporting lizbon': 'SCP', 'sporting cp': 'SCP',
   'hapoel': 'HBS', 'hapoel beer sheva': 'HBS', 'hapoel be er': 'HBS', 'hapoel beer': 'HBS',
-  'cska': 'CSK', 'cska sofya': 'CSK', 'cska sofia': 'CSK'
+  'cska': 'CSK', 'cska sofya': 'CSK', 'cska sofia': 'CSK',
+  'aek athens': 'AEK', 'aek': 'AEK',
+  'jablonec': 'JAB', 'fk jablonec': 'JAB'
 };
 
 function normalizeName(name) {

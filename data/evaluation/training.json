@@ -6,13 +6,13 @@
     "validationRounds": 3,
     "newRounds": 3
   },
-  "eligibleMatches": 54,
-  "eligibleRounds": 4,
-  "trainMatches": 15,
-  "validationMatches": 39,
-  "trainRounds": 1,
+  "eligibleMatches": 59,
+  "eligibleRounds": 5,
+  "trainMatches": 29,
+  "validationMatches": 30,
+  "trainRounds": 2,
   "validationRounds": 3,
   "phase": "waiting-for-data",
-  "checkedAt": "2026-12-03T17:35:37.068Z",
+  "checkedAt": "2026-12-05T19:53:23.415Z",
   "activeModel": "composite-v2"
 }

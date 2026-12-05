@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "68bd582b-0cc7-4feb-523e-08def4816f89",
+  "roundId": 1547,
+  "home": "AME",
+  "away": "ALA",
+  "kickoff": "2026-12-05T13:00:00.000Z",
+  "kickoffRaw": "2026-12-05T16:00:00",
+  "status": "final",
+  "observedAt": "2026-12-05T19:53:20.754Z",
+  "revision": 2,
+  "stateHash": "6088cf9e0f1c045965f4f5071779ecf854e4c4c4fddc6035f176b40a66012ee3"
+}

@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "daff9e37-7eff-4181-5240-08def4816f89",
+  "roundId": 1547,
+  "home": "KON",
+  "away": "GAZ",
+  "kickoff": "2026-12-05T10:30:00.000Z",
+  "kickoffRaw": "2026-12-05T13:30:00",
+  "status": "final",
+  "observedAt": "2026-12-05T19:53:14.576Z",
+  "revision": 2,
+  "stateHash": "19bae4b3e70a177dac8d08313446c6b91c387d3e12605af36f355503fcb9ccea"
+}

@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "b429109b-e559-4ed9-523d-08def4816f89",
+  "roundId": 1547,
+  "home": "IBFK",
+  "away": "FEN",
+  "kickoff": "2026-12-05T16:00:00.000Z",
+  "kickoffRaw": "2026-12-05T19:00:00",
+  "status": "final",
+  "observedAt": "2026-12-05T19:53:14.576Z",
+  "revision": 2,
+  "stateHash": "f9d9dd4ccff61496bab9b81a07341e142ce85a4b149bfbcc711e4c891b328bd8"
+}

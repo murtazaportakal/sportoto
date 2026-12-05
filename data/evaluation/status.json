@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-03T17:35:36.205Z",
-  "roundId": 1547,
+  "checkedAt": "2026-12-05T19:53:22.582Z",
+  "roundId": 1548,
   "captured": 0,
-  "existing": 15,
-  "ineligible": {},
+  "existing": 0,
+  "ineligible": {
+    "unverified-kickoff-timezone": 15
+  },
   "resultObservations": 0
 }

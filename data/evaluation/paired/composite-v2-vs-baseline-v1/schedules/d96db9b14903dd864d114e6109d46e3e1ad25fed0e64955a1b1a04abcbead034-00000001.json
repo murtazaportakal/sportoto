@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "round-1548-pos-8",
+  "roundId": 1548,
+  "home": "ARS",
+  "away": "RMA",
+  "kickoff": null,
+  "kickoffRaw": "2026-12-09T23:00:00",
+  "status": "unconfirmed",
+  "observedAt": "2026-12-05T19:53:14.472Z",
+  "revision": 1,
+  "stateHash": "0448ae927b970509e55b0a07dafd93d1bc6f8924e66a430811038a0e5ddd2e80"
+}

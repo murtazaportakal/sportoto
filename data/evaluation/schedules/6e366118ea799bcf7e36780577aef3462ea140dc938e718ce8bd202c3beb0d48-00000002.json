@@ -1,0 +1,13 @@
+{
+  "provider": "sportoto",
+  "providerId": "d67b06df-aeda-472e-5241-08def4816f89",
+  "roundId": 1547,
+  "home": "GAL",
+  "away": "RIZ",
+  "kickoff": "2026-12-04T17:00:00.000Z",
+  "kickoffRaw": "2026-12-04T20:00:00",
+  "status": "final",
+  "observedAt": "2026-12-05T19:53:14.576Z",
+  "revision": 2,
+  "stateHash": "b53effa58e9ed36d34494d1551528c3fe692527aafc2714dc7db532c9a7c6355"
+}
