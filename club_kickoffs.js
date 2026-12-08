@@ -8,7 +8,8 @@ const cupCompetitionsByLeague={
   'ita.1':['ita.coppa_italia'],
   'fra.1':['fra.coupe_de_france']
 };
-const allCompetitions=[...supportedLeagues,...Object.values(cupCompetitionsByLeague).flat()];
+const uefaCompetitions=['uefa.champions','uefa.europa','uefa.europa.conf'];
+const allCompetitions=[...supportedLeagues,...Object.values(cupCompetitionsByLeague).flat(),...uefaCompetitions];
 function teamLeague(team) {
   const match=team?.statsSource?.url?.match(/\/soccer\/([^/]+)\/standings/);
   return supportedLeagues.includes(match?.[1])?match[1]:null;
@@ -97,6 +98,35 @@ function clubKickoffResolver() {
           const feed=cupFeeds.find(item=>item.league===cup&&item.date===date);
           if(!feed||!Array.isArray(feed.data?.events)||!feed.data?.leagues?.some(l=>l.slug===cup))continue;
           const [matched]=matchClubKickoffs([{...f,kickoffSource:{provider:'espn',league:cup}}],[feed],teams,now);
+          if(matched&&matched.timezoneStatus==='independently-matched-utc')return matched;
+        }
+        return f;
+      });
+    }
+    const uefaRequests=new Map();
+    for(const f of resolved) {
+      if(f.timezoneStatus!=='unsupported-secondary-league-or-date')continue;
+      const date=f.kickoffRaw?.slice(0,10);
+      if(/^\d{4}-\d{2}-\d{2}$/.test(date)) {
+        for(const uefa of uefaCompetitions)uefaRequests.set(uefa+':'+date,{league:uefa,date});
+      }
+    }
+    if(uefaRequests.size) {
+      const uefaFeeds=(await Promise.all([...uefaRequests].map(async([key,{league,date}])=>{
+        if(!cache.has(key)) {
+          const url=`https://site.api.espn.com/apis/site/v2/sports/soccer/${league}/scoreboard?dates=${date.replaceAll('-','')}`;
+          cache.set(key,axios.get(url,{timeout:15000}).then(response=>({league,date,url,data:response.data})).catch(()=>null));
+        }
+        return cache.get(key);
+      }))).filter(Boolean);
+      const now=new Date().toISOString();
+      resolved=resolved.map(f=>{
+        if(f.timezoneStatus!=='unsupported-secondary-league-or-date')return f;
+        const date=f.kickoffRaw?.slice(0,10);
+        for(const uefa of uefaCompetitions) {
+          const feed=uefaFeeds.find(item=>item.league===uefa&&item.date===date);
+          if(!feed||!Array.isArray(feed.data?.events)||!feed.data?.leagues?.some(l=>l.slug===uefa))continue;
+          const [matched]=matchClubKickoffs([{...f,kickoffSource:{provider:'espn',league:uefa}}],[feed],teams,now);
           if(matched&&matched.timezoneStatus==='independently-matched-utc')return matched;
         }
         return f;
